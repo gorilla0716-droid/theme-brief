@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-14T08:41:45+09:00",
+ "updatedAt": "2026-12-15T08:54:16+09:00",
  "asOf": "",
  "marketSource": "",
  "market": [],
  "headline": {
-  "title": "[시황발자국] 12월 12일(토) 글로벌 시황 : 유가 6% 급락·금리 진정에 필라델피아 반도체 +4.24% 반등! 야간선물 +1.99%, 월요일 코스피 5,064선 반격 시나리오",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUUFTeFlrSE9lZEJZN1RLYjUyb2d1SkdhU1lXMjdVS0c0cldFOVBLUlJFdDZhOTEtOUJrbmstZDBvcDA3SlFsajRoVlp0NWZVYnNEaVJQOWNiM1phcDhzYlhiVnExOHQ4d3hzak5adWdOUDNqMFZ3WVROVGRyS2lFOEN5YXMyS3Jh?oc=5",
-  "source": "네이버 프리미엄콘텐츠",
-  "date": "12.12"
+  "title": "코스피, 지난주 급락 딛고 반등…5,100선 마감",
+  "url": "https://www.yna.co.kr/view/MYH20261214014200038",
+  "source": "연합뉴스",
+  "date": "12.14"
  },
  "themes": [
   {
@@ -15,75 +15,75 @@
    "name": "반도체",
    "keywords": "HBM · 엔비디아 · 메모리",
    "summary": [
-    "[모닝 리포트] \"반도체, 마이크론 실적 전망과 주주환원 주목\" (뉴스핌)",
-    "삼성, HBM 점유율 35%…SK하이닉스와 격차 9%p (서울경제TV)",
-    "[김대호 진단] 메모리 반도체의 숙명...번스타운 시간표 (글로벌이코노믹)"
+    "삼성전자 2106조·SK하이닉스 1100조 국내 베팅 vs TSMC 해외 다변화 (파이낸셜포스트)",
+    "SK하이닉스, 日 미야기 후공정 공장 추진설에 \"확정된 사항 없어\" (뉴스핌)",
+    "[리포트 브리핑]OCI, '반도체 소재 중심의 성장 전환' NR - 유안타증권 (뉴스핌)"
    ],
    "watch": "체크: 외국인 반도체 순매수 전환 여부, 미국 필라델피아 반도체지수",
    "news": [
     {
-     "date": "12.14",
+     "date": "12.15",
+     "source": "파이낸셜포스트",
+     "tag": "z",
+     "title": "삼성전자 2106조·SK하이닉스 1100조 국내 베팅 vs TSMC 해외 다변화",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02M1NCalBjMjc1b3RsSXdfVnAzTWl6dE9PMVRTOXdrT3F4VjJlZTU3UkpOSmt4RXF5azJZOVQ5dlFud1RCZXlyZzJzaUkxOTJiZlEtOUNnRDBBMktQUS1jOTdnNVBSRVFHNzJ5ME51dlBGV2t0?oc=5"
+    },
+    {
+     "date": "12.15",
      "source": "뉴스핌",
      "tag": "z",
-     "title": "[모닝 리포트] \"반도체, 마이크론 실적 전망과 주주환원 주목\"",
+     "title": "SK하이닉스, 日 미야기 후공정 공장 추진설에 \"확정된 사항 없어\"",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBREM3dzBCR2d2TTNBTTFmY2h1X0hERFN4eDJ4VEV5MTRxdmVfLVhwYjdZOXFtY3NmY0RWWE1ybXE2WTRHWkVNT0kxeE82SWN6eXM4b0h5QTdvQ0Jz?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxc29DM2RQNmNSUUdnSUUtcHQ1TWN0OHNKbTRVMl9Id0Z6LXY4M2xteXpLR1BPcF9PZUkxVDdEdHpnNjBLVXZsdFJ0S2ZZUXhEUUVUc0N0Z1dNQTNy?oc=5"
     },
     {
-     "date": "12.14",
-     "source": "서울경제TV",
+     "date": "12.15",
+     "source": "뉴스핌",
      "tag": "z",
-     "title": "삼성, HBM 점유율 35%…SK하이닉스와 격차 9%p",
+     "title": "[리포트 브리핑]OCI, '반도체 소재 중심의 성장 전환' NR - 유안타증권",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ySXc3dzVmSkZxMXhsX25NNjJXaGtfcksyRDVZdEsyMl9jMXFUdUZ6OEhDdV9weWpLZ0tFRldrRElfTjBFbDloTllVNUpOTk83TkZLaHlOUWpYSnM0WjZkSlJtLTI?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHQWxHRHJ6ek5FaENzX2xDd1ZXNVY3MkhTTE54b3BCd0JFYzVKeDZDc1UzYVBFbXNRZzBadGZZNHUtMmFDQkRuTnRidE9GaWNmR0JDMjNhaGRYUUp5?oc=5"
     },
     {
-     "date": "12.14",
-     "source": "글로벌이코노믹",
+     "date": "12.15",
+     "source": "조세일보",
      "tag": "z",
-     "title": "[김대호 진단] 메모리 반도체의 숙명...번스타운 시간표",
+     "title": "SK하이닉스 '자사주 매입' 종료, 삼성전자는 75조원 '주주환원' 임박...주가 향방은? [주가동향]",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGw0dzgzaGFpOFc4eklVVURENXR0Q0ZsR3Vsd3FnVWlmSVZBVVhCVkIzM1FxREF5MXozQjhJalNZTDhwdWNuMWRwOUNTRXBReDgyZGFrN0VmcGtBX2RPWXRkUTdVdVlxNHN3YXZEcnFDNy1kVUs2Ykpyb1liZ3g0TUJJQ2g?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45RHV5S0FrR01kbWhwc0hKVEw1Z1hZQldmQ3dCc2RHM0E2MjJTUFZJNFBZdzlCZFBoWFRsYjNfdTZwV0tSQWZvYnFFUXZLWE8zQmlxRjRlLXF1VWhuS2FR?oc=5"
     },
     {
-     "date": "12.14",
-     "source": "데이터투자",
+     "date": "12.15",
+     "source": "스마트비즈",
      "tag": "z",
-     "title": "삼성전자·SK하이닉스 시총 비중 44.6%로 7개월 만에 최저",
+     "title": "AI가 키운 새로운 테마주···반도체 다음은 '사이버 보안株'?",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBSUJXWUxzZlA3djNTYWxLZWh6WlpWcVF6a1lqcy0xTlFyc3FMVU93bUUyQjIxQkxVcVdWUHk3eTlNakdoUHNpN09ORGhONVlacUtTeUEwV05nUGU3ZjZ2angza2VGejV4Q3p3OHNkaGhiZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWHltN3dmLWxPRVdpbXprQUx6QjFLU1ljM2U3YjZHeHFTM2wyYjd5MWxLeUZoRDB6WDNjdUQtY3h0dEtMX0hWTGZiMTE2SHh0NUpBd0FfUUgyZjE4TThLUUFuNy1zaHVJbEpiWg?oc=5"
     },
     {
-     "date": "12.14",
-     "source": "데이터투자",
-     "tag": "z",
-     "title": "SK하이닉스 HBM 점유율 44%로 1위…삼성전자와 격차 9%p로 좁혀졌다",
+     "date": "12.15",
+     "source": "경향신문",
+     "tag": "n",
+     "title": "엔비디아 주가 19개월 만에 최저치···반도체주도 부진",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uemFMbk1KT3FwRTg4cV80R2hBY0NzdHBxbUYtQWE0WkxZUlh0bnhkenRJd0hhUVA5dTJsTGVMNmhwanFTejNnN3Vqb3JNR0VRUWFBQkdwWTlYbUczSW1VVVM4NVJZX1ljSW9IZU1LTkFvemM?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CZkxmcXNGRktQTDEtcERNY3FvSUxpWXhGTFRoRVltanNBMUpMRE5Jbkh3RFJHZkdfdW4yNEhVRG9UeUtUalNCRHlXR19CTUpJVnFPTjdkYVAtQQ?oc=5"
     },
     {
-     "date": "12.14",
-     "source": "이투데이",
-     "tag": "z",
-     "title": "[증시키워드] AI 자금난에 반도체 출렁…삼전·SK하닉 관심도↑",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MWEd1aGU5c3Q5bkxqZ3hudG5PcGZoTWNYYlVjNnB3LWd3TFJITHNaOExHWVR0Q0YzenB6UEZSTVk4OS1VVWNfUFFkRWJCRFpXRk1rQw?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "이투데이",
-     "tag": "z",
-     "title": "키움證, “삼성전자, 4분기 실적 전망 낮춰⋯목표가 27만원↓”",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80bUhwTmM0ZGRIa3hfYXNmXzB5TnRWSlhSeHEtNHd4NlNpQXByUHRzM01lOS1YanM1YmR3bzhQZnJtUzA3NEZ4QkpoeG0wZ00tbjNPMA?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "자본시장뉴스",
+     "date": "12.15",
+     "source": "팝콘뉴스",
      "tag": "p",
-     "title": "[주간증시전망] 미국 반도체 반등…코스피 5000선 지키기",
+     "title": "SK증권 “한선엔지니어링, 반도체·ESS 신성장 산업 확대…주가 재평가 기대”",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUk84SXNWUzFVTHlYOGVKTEZqa3dyck1xNzM1bXhtck4zR2pRZUtpa3FxR1JoNFNlWVJZTGZkUHpiNjRuY0ZCbDh0aHZkcVZKblA3eGhwSnB1MDZFVUZVMVZJS1MxY255?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iYzRDR1I0a0ZLejJDZElQaVFwQUxKVXlyTGVrUFk1QmZlMDdRYWxNcm5UQnVXOTRSRXI1UnhkN21PWG0xeFhqaDJBamRSRm1yb0hkU0JYUnVaSEl1Sl9iTElpQ1kzYjBQQXRCWHFkZw?oc=5"
+    },
+    {
+     "date": "12.15",
+     "source": "서울파이낸스",
+     "tag": "z",
+     "title": "[초점] 美, 中 AI반도체 봉쇄 재시동···삼성·SK 득실은",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SenRQbTdWcFlBWkY2aGx1c0ZYbmZ3V1MzX296VXVFUC00TFdYVElOU0JaTkZNajBvbDgwWUNpaHdzTllDclZKMXZKNlphcHA0SGFVTXAzWFpMRndDQUo4TGJCT18xdVBreVE?oc=5"
     }
    ],
    "stocks": [
@@ -124,75 +124,75 @@
    "name": "2차전지",
    "keywords": "ESS · 배터리 · 양극재",
    "summary": [
-    "[모닝 리포트] \"아이비젼웍스, 수주잔고 확대에 중장기 성장 기대\" (뉴스핌)",
-    "[박정식의 국내 주식시황] 반도체 저가 매수세 유입 및 로봇, 화장품, 항공/여행 테마 등 강세 가능성 (뉴스퀘스트)",
-    "“1만피 전망 증권사 다들 어디갔죠?”…한달새 ‘닥터 둠’만 남았다 (매일경제 마켓)"
+    "5조원 굴리는 남자가 말했다, 삼전엔 1월 돼야 산타가 온다 (조선일보)",
+    "\"한국토지신탁·한국자산신탁, 내년도 이익 정상화 유지될 것\" (이데일리)",
+    "엔켐 대표 주식 44만주 강제처분…거래 멈춘 뒤 '반대매매' 실토 (한국신용신문)"
    ],
    "watch": "체크: ESS 수주 발표, 리튬 가격, 증권사 목표가 변화",
    "news": [
     {
-     "date": "12.14",
-     "source": "뉴스핌",
-     "tag": "p",
-     "title": "[모닝 리포트] \"아이비젼웍스, 수주잔고 확대에 중장기 성장 기대\"",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nNC0ta241QkNZTExEZDZSZ25MYmZQUS1sN2pwZE5ndmVjOXM0TWVmMzlkbUlzQ0ZyV3lINEtVZzZ5akktYl9fbmltVFZFV002TDRFRDdzQUp1VHlw?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "뉴스퀘스트",
-     "tag": "p",
-     "title": "[박정식의 국내 주식시황] 반도체 저가 매수세 유입 및 로봇, 화장품, 항공/여행 테마 등 강세 가능성",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yQkhJeTRHM1hnWUhEakFma0pFbnVXblItU2tSYkpqdnZDQkVfU3ZmUHV4TlhpbFNxUlJ1Rm02cWc2R1I0UmxQNXRPeVl2YmVMcUdXLUVPRTBxNjMzNldVNXB4NEgxZXpUOFo0aVd3TQ?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "매일경제 마켓",
+     "date": "12.15",
+     "source": "조선일보",
      "tag": "z",
-     "title": "“1만피 전망 증권사 다들 어디갔죠?”…한달새 ‘닥터 둠’만 남았다",
+     "title": "5조원 굴리는 남자가 말했다, 삼전엔 1월 돼야 산타가 온다",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13OWloS1lycFk0cmVjUW5mX1hRSXFnakJKMlVVU1EzWjM2VWJSSklzNXdVeUJYYUo4QWFXUjBXdWc0Sm9jN2Q2UXE3Wm9zWGdaMlE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2ZJbzBpVV9QdmdFY09HOEN2WXA0aVlQS3R1bFpDQlZ1TVJQOG8zbnZCSWljdnBuNkw3SVBycVdFa1NhZ3FxUk9zOWhYTVV5UGtBV1A4a2R4Sl9jdFlTb3ZzRDE0alk3OUdHdkpYM2VjM0xsc25GeEE3c0xpQ2R5Zkxvd3NwOWxNUVJjRG53?oc=5"
+    },
+    {
+     "date": "12.15",
+     "source": "이데일리",
+     "tag": "z",
+     "title": "\"한국토지신탁·한국자산신탁, 내년도 이익 정상화 유지될 것\"",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNzkwamxBMzBFMDh2Tk8yQWlTTlVFaEpyZkpCbDlEVmgxT1A2NFQybEtPay12N2lkYmJJVHR6WU00TUVId1BHUkZvSU1ib09KblVHbnFpbFQ4SkxDVnBlR2gwTF8wWnBPaXlBc0FkdGpLOXBBODR0bHg0QlhyNUV4LQ?oc=5"
     },
     {
      "date": "12.14",
-     "source": "CBC뉴스",
+     "source": "한국신용신문",
      "tag": "z",
-     "title": "삼현 주가 8만원선 유지…로봇·방산 육성 정책도 살펴볼 대목",
+     "title": "엔켐 대표 주식 44만주 강제처분…거래 멈춘 뒤 '반대매매' 실토",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51anpKWWc5UDJpWVN1aWJjSE01UWNnM21SZEx3YllpY2JqM1hhdmhKR0FUaWVEc19HalFKSnREZ0hSX2w5RFpxaElWMXFIdUo1OHlzMUNVa1F0NDFrRC16Q01TNWpXa21y?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0Tmk0Q1MtZkRKOWplOW5aYVpQSWh1cmZpR19lNG1sZEo1MC1ZczdKQXZfMFBkMmNDQ2JJbkFldkN4S2M4SENmUk8ySHcwUTZtZnMzQVhlZjJkenZ5MG5XQzFyLUxJRm11LTFr?oc=5"
     },
     {
-     "date": "12.13",
-     "source": "Traders Union",
+     "date": "12.14",
+     "source": "핀포인트뉴스",
+     "tag": "p",
+     "title": "[코스피 지수선물 옵션] 조선·전력기기 웃고 방산주는 혼조… 삼성SDI·LG엔솔·에코프로 상승",
+     "summary": "",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTdHNHUUF4R080ZVpJQ2JWdGJyaGJRbEFtdVBOYWhjSE1sLTktelJ0VmhRaWoxVlluYUJPT1NSMTZyM2xVTFBHNzdWQVhkTld2b2p4SUdyRFFjNFlId0pQTVJjbUIycDRLVGZzN2IzRXpJeEXSAXdBVV95cUxNNm56UW9oYlBRSmZ1NW5xOFl3ZVktQjlpblRGT2ZIYWdsdDhoS1hWUDJlOGIzOFRkRzNCN2N2ZG05Wlk0dno3S1djdUpoaEwtVENlZ19rUlpXSi1ZNGRlbXRDZkFfQzVWTThOLTAzR0dDeEE1UGUyZw?oc=5"
+    },
+    {
+     "date": "12.14",
+     "source": "뉴스1",
      "tag": "z",
-     "title": "한국 반도체·AI 투자에 해외 자본 유치 과제…싱가포르 모델 주목",
+     "title": "[주식잘파] \"버핏과 90분 식사\"…9년 전 만남에서 배운 투자의 원칙 l EP.3",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3dxWVdxSWdkNG9XdDZXUHVyMk5ROUc1WGgwRlJPOVVhUk9IMjVwNFgwWEZ5c1VEYVJveDNaY3RyR1I1c3JWREtYbkNFWkI4amdyRS1mSV9TRVM3VVQ1a3lqbUJfdk5pZDROOVRhVl9nekVGakhDbWk2TzJwSXN1Q0luUmZUN0tCMXhhV3FZdzRDclRMNUpWN1ctaWxvbXJ5UWFGdUhuZ1poN29relJZcXh4Z2ROejZq?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yTWk0UnRxVFJCQVFRek9vM0RaMUkycjd1TnhsMERqZFE0ZUk2amtQOTVZUEN1cExDSlhlakotRHpqSXQ0cVJ0WQ?oc=5"
     },
     {
-     "date": "12.13",
-     "source": "전남일보|진일보",
+     "date": "12.14",
+     "source": "핀포인트뉴스",
      "tag": "p",
-     "title": "코스피 조정장 속 ‘소외주’ 반등…K팝·바이오·2차전지 ETF 강세",
+     "title": "코스피, 기관 매수에 1.32% 올라 5100선 회복...코스닥 3.71% 급등",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xNXczNkFsaGd2aVVFNTBGU3d4TGYzdEhoUHBQTndEUFpXWVFzcTdRdnBsRUlTV0M4b0d5WnUtQ1U5WG9qVnNLakVWSGJRMlpLOXhnbFpuUkFuU3hZVlplRTIyV0V2d2xYbFVCUTBwUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzeGhUbUEtaER4cW1Bb0tlenZ5bEVKQlpGdjY2dWZ1cUNKM21tZ1FYMl9kckl0eEwyUFdZZDB6LXpQR25FbmFLOWRJX0JNd2NpUGd5QkNycWtqX3dRakx6MGh6S2E3bS0tQ3lGTVJHbXRwclHSAXdBVV95cUxOMEJzTVl5OFFzQ1FPdjhzaE1ITkttY2FIVk9sa2E0dFVkc2xoZ3VIbmF4MV9WQzRvWVhIbE9qTVdHS09JRlZZUlRiR2hyZ1Itakh5SEtqS1BZbVJFbTBJb0VZbVFZeDN3eXlLanFkOTdYQTZEU0JwUQ?oc=5"
     },
     {
-     "date": "12.13",
-     "source": "전남일보|진일보",
+     "date": "12.14",
+     "source": "재경일보",
      "tag": "p",
-     "title": "삼성전자 인수 소식에 삼성공조 급등…증시 흔드는 ‘이름 착각 투자’",
+     "title": "코스피 주가 1.3% 반등…5130선 회복",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pRjh5ZFRONjBFRDZrVkZrckt2OGF2U3A4S2tRTzNBcTlnblJvNU5YMFVxbFI5aEstQW5PUy1OLVE5UHE5ckc2UUtNa0pIdktUX0RBaUQwSmZHd3l5bFpVX1RGZWI4NWpvUlNWVUNqZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPNnNQWS1NT1p3NURYTDFWNnZVOXA4bHNUaVVaOGZZSEVMOFlBLXJSX2dqSXhTZ1U0eV8tRncyRzVoNnpaSjRTUzUwNA?oc=5"
     },
     {
-     "date": "12.13",
-     "source": "글로벌이코노믹",
-     "tag": "p",
-     "title": "힘겨웠던 K배터리 1년…보조금 끊기고 중국에 밀려도 ESS로 반등",
+     "date": "12.14",
+     "source": "한국경제",
+     "tag": "z",
+     "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 14일)",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE9JOHJkeVQ5eWlubU42X0h3TzI4bVJqRXROSXVWQ2ZrSk8zUG1oVHU5U3Z3Z0VrdWc3UU5VdTNUbzR6VEQyTDVkRl9lbkU0dU1xWHR3OUV6R3VvVDVQU3BzalV1WHFhTXBQd2M1MEVjdVNRdzVTQkVNSG84UWtKa1NR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UMU9Nc3ZrMDVWcnJzNkthWWd1MnA3ZUF1MVh6V3FUUVJRN0prWllmTEVpWHlhLTdTaVBod25sdUVRYkpDOGFmLWh6VmpKbWkzZTZLUHhvSkswQQ?oc=5"
     }
    ],
    "stocks": [
@@ -233,75 +233,43 @@
    "name": "방산",
    "keywords": "K방산 · 수주 · 유럽 재무장",
    "summary": [
-    "[박수연 칼럼] K-방산 수출 공식이 바뀐다…완제품 수출 넘어 현지 생산·산업 협력 확대 (더밸류뉴스)",
-    "현대로템 K2 400대·KAI FA-50 40대 거론, 모로코 현지화 전략 부상 (글로벌이코노믹)",
-    "Jefferies Cut Its AeroVironment Target After a Record Quarter. It Stil (TIKR.com)"
+    "현대차증권 “방산, 대드론·무인체계 성장 기대…2028년 신규 매출 본격화” (이투데이 on MSN)",
+    "K-방산, 내년에도 두 자릿수 증익… 현대로템은 수주 공백 부담 (s-journal)",
+    "독일 전차와 겨룬 현대로템 K2·한화에어로스페이스 K9…70년 만에 유럽·중동 뚫은 한국 방산 (글로벌이코노믹 on MSN)"
    ],
    "watch": "체크: 유럽·중동 신규 수주 공시, 원/달러 환율",
    "news": [
     {
+     "date": "12.15",
+     "source": "이투데이 on MSN",
+     "tag": "p",
+     "title": "현대차증권 “방산, 대드론·무인체계 성장 기대…2028년 신규 매출 본격화”",
+     "summary": "",
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%98%84%EB%8C%80%EC%B0%A8%EC%A6%9D%EA%B6%8C-%EB%B0%A9%EC%82%B0-%EB%8C%80%EB%93%9C%EB%A1%A0-%EB%AC%B4%EC%9D%B8%EC%B2%B4%EA%B3%84-%EC%84%B1%EC%9E%A5-%EA%B8%B0%EB%8C%80-2028%EB%85%84-%EC%8B%A0%EA%B7%9C-%EB%A7%A4%EC%B6%9C-%EB%B3%B8%EA%B2%A9%ED%99%94/ar-AA2jxHWg"
+    },
+    {
      "date": "12.14",
-     "source": "더밸류뉴스",
+     "source": "s-journal",
      "tag": "p",
-     "title": "[박수연 칼럼] K-방산 수출 공식이 바뀐다…완제품 수출 넘어 현지 생산·산업 협력 확대",
+     "title": "K-방산, 내년에도 두 자릿수 증익… 현대로템은 수주 공백 부담",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qVnVGSWdKWVdOZU1kaTRYdnE2TVBma0lVMjdoLTJOQW54VTNaRXpZQTBDa2MtODdiemlfVFk1cS10OC1DXzd0WHU2Rkg2M1NVUjZzVA?oc=5"
+     "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46324"
     },
     {
-     "date": "12.13",
-     "source": "글로벌이코노믹",
+     "date": "12.14",
+     "source": "글로벌이코노믹 on MSN",
      "tag": "z",
-     "title": "현대로템 K2 400대·KAI FA-50 40대 거론, 모로코 현지화 전략 부상",
+     "title": "독일 전차와 겨룬 현대로템 K2·한화에어로스페이스 K9…70년 만에 유럽·중동 뚫은 한국 방산",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNblFUUjRRNHNCVjFMbHJ1d0Zic21ZUVJDMUZZc0liZTZoTkRMMEFyYVRWWVZxbThZbGVyVEE4MnoxUEdHWXdTRDVVRDRoc18tYmFkQXpOYi03TEpGTEQ0WFFYbXd5elNFc0VjUnBlUzdMYmM1NExxWWxhZE84QUFqeg?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "TIKR.com",
-     "tag": "z",
-     "title": "Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSm5sbkRtNHhiMWczS0RIZkhtejFGMFpqcWVMUzBJTDVQM3hoUmVKRDF2dzdoQ3k3U3d0bHd1UElEclRsLVJWREtmRnZOd3JYTFFsSkszZXhZdWNwcmozNEFBZUlhUzJUN1dYUGtQbzRsS0xTd2ZWNlQycXRrXzg5TWJYOWRwSTlyMHVzeHBaMXFWdUFfN29fNUNORlZ5ZzI3d2dqSFI2TUpKZWZnWlEyVFVsc3I?oc=5"
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EB%8F%85%EC%9D%BC-%EC%A0%84%EC%B0%A8%EC%99%80-%EA%B2%A8%EB%A3%AC-%ED%98%84%EB%8C%80%EB%A1%9C%ED%85%9C-k2-%ED%95%9C%ED%99%94%EC%97%90%EC%96%B4%EB%A1%9C%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-k9-70%EB%85%84-%EB%A7%8C%EC%97%90-%EC%9C%A0%EB%9F%BD-%EC%A4%91%EB%8F%99-%EB%9A%AB%EC%9D%80-%ED%95%9C%EA%B5%AD-%EB%B0%A9%EC%82%B0/ar-AA2jvR3K"
     },
     {
      "date": "12.12",
-     "source": "뉴스웍스",
-     "tag": "p",
-     "title": "'수주 잔고 100조' 연내 재진입 가능할까…K-방산, 막판 빅딜 총력",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YcFNGd1lwMVdlY1pBNWZKaWVNZTBaMWcyTXFIcHRRTHVHOGFTZlpjSXhLSi16NXdCSjlqR1JUUWNqQ2Z1R3NuYXByV2dVZTdVUldMQXV3Z2x0NU5SSnZqOEtKMUdtOS1GdW1QWm5DWQ?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "https://www.climatepol.com/",
-     "tag": "p",
-     "title": "[방산 WEEKLY KOREA] K-방산의 새로운 시험대…수주 둔화 속 AI·무인체계로 돌파구 찾는다",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42X3JxU1J2SlhON29ScHgwclpDOWNhaHlacEN6VW9pZTR5WkU1VEZBRkNONHpnc3pkeHdfZ3VBdTNxQmcyRzJBTEltZndId3lLNkt6OEdwOGRhM0ZyelNCbG41RC1HQXNITW44cQ?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "Benzinga",
+     "source": "kr.benzinga",
      "tag": "z",
      "title": "캐시 우드, 사흘째 ‘집중 매수’···원자력·크리스퍼·방산주 담았다",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOZWNMdXdpb3NPYXhGUnFTRU5nTE5VZEVRc1ZOX1I5ZTMwci1aRzVnaGZtTDZadGlUbm05TnFOWnJpN0FkVVl6YUh3SmVCSWZKbG4xWlVrSW9IOVg4STFJZDhzM1N0WWFTNkdRZUw1b1AzNU1RZ0J5QWNVQ1NqSXVQNzNSSkU1ZTNmbkRnbUVTYUtvdVFBdDN4NjRIaDVQMDlhajZpMDdGOFVSQm1ZUkgyWU1fZ1g1amlPaFlEUEE4MVhNcGR1cm5PSmVEQjJHUHBPRENLY0RvOWxObm00bHZnVHFWRnlrT1BFemMxdWtTemlVbWpIRXZvanFTUWVXVnQ2QmN1dEVWcWZrZEdYMldpVEhTQ2pNZ0Z5QXdoQ0NOa1dQbk56QUE?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "Benzinga",
-     "tag": "n",
-     "title": "비트코인 4만 달러 리테스트?···2018년 약세장과 닮은 흐름에 하락 우려",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNYml1M2ZsX2doWTQwVEdNbFNOM1hYSXZQeTFid0c2VjF6R2Jha2tpMjZCLWp6QnBhRW90elF0anZrZVJ1c2lPSVF4TmpnRFdjOTQxc01yMEl4b29xd2MyT1RDWkFEVGp5bGwyZUJRbWxaQUNmZ3F0MDlVbkFoeFhPLTNvUWY0R2Fnb1ZLd0FsZ0s5STdUYWw5YlJ2QXdPVHRwVlBMLVRZaHUwZkVtbjl2Q2VfMjl5RGNIemQtU1ZXUlBrTVhTMFlLV1Vid19UNV9RQ3JVWmpaMWZKQTlwWEN2d25RdWFpNGlvZURhLWc1aXFueV9aZGZ6LWRnNVAtR2FSME5vQTgtaFBPemVLRE5Eb0dVUHYyMmxwUGNOZzVNX3pjQ1ZsXzlFY3hRUDNJQU5hX1FER3hsOA?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "Benzinga",
-     "tag": "p",
-     "title": "비트코인 4년 주기, 중대한 검증 국면···4만 달러 바닥 찍고 반등할까",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQT1A2cUVweGd4d2dqa0hrWEJlYTBJSGw4Mnd1d0VUZHpZM09PUTNRWW1KcElzMUMxOExXOVVUNG5yVDU2bnV6Z3AzbFM1VGpEd0o2bDZlaVhZTTQ3NjB1Z1hmSGhLX19oVGRQdktFb0x4UTE2MTdXVXBBNkxBMzlQLVRTNlp0YnREb0NNU3lINldBZGdCb2twem9wMVpYemFZS2VKRmlWMnRGanFzdEs0UzBFY3JHNlZkRkNEU2ZDTVdacHI5U2hPWDBmX0ljUjdvRWpKSFF3YlRzQUZUb2ZVcXZ6Sk1wMG5Pa21aNEJMdnl5Q0xnbHE5Vmt2YjJ5aV9ldEd1T0xIUkw4VUVGUUZ6cjdmS1psX0hiUVJMUkg3UlVzdDdEWlpNdEQ2S0NqMWpYVTI5Q2tsRVFSNzlkdmdhdEFB?oc=5"
+     "url": "https://kr.benzinga.com/news/usa/trading/%ec%ba%90%ec%8b%9c-%ec%9a%b0%eb%93%9c-%ec%82%ac%ed%9d%98%ec%a7%b8-%ec%a7%91%ec%a4%91-%eb%a7%a4%ec%88%98%ec%9b%90%ec%9e%90%eb%a0%a5%ed%81%ac%eb%a6%ac%ec%8a%a4/"
     }
    ],
    "stocks": [
@@ -342,75 +310,51 @@
    "name": "바이오",
    "keywords": "CDMO · 기술수출 · 약가",
    "summary": [
-    "'30억 숨통'에 운영자금 확보 안간힘…바이오기업 '소액공모' 행렬 (비즈워치)",
-    "'우리도 당할라' 기업들 비상…주가 16% 치솟은 회사 정체 [한경우의 돈 되는 데이터] (한국경제)",
-    "[김형석의 프리Zoom] 코오롱티슈진 1000억 투자, ICS의 셈법 (블로터)"
+    "미국·중국·중동 문 두드리는 K톡신…대웅제약·메디톡스·휴젤 주가 탄력 (핀포인트뉴스)",
+    "[2027 업종별 전망] ⑥ 제약·바이오 새 기회 여나...'JPM HC·바이오시밀러·M&A' 주목 (오피니언뉴스)",
+    "기술이전·실적 성장에도···제약바이오 잇단 상장 철회 왜 (뉴스웨이)"
    ],
    "watch": "체크: 미국 약가 정책, 기술수출·CMO 계약 공시",
    "news": [
     {
      "date": "12.14",
-     "source": "비즈워치",
+     "source": "핀포인트뉴스",
      "tag": "z",
-     "title": "'30억 숨통'에 운영자금 확보 안간힘…바이오기업 '소액공모' 행렬",
+     "title": "미국·중국·중동 문 두드리는 K톡신…대웅제약·메디톡스·휴젤 주가 탄력",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxcDVLQmFnZFNQTGhKTXFDVlpsMklYVUtvMzVJZnJCSWlZRFlObUt0bDdSRFdWVWdVQm9PYVZNeE5MT3BKZlJRMTUyWnRpMzNPZDB4TnoyTGV3c1lmUzFIWS16eE91UlRpeFJTLVprRQ?oc=5"
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513876"
     },
     {
      "date": "12.14",
-     "source": "한국경제",
+     "source": "오피니언뉴스",
      "tag": "z",
-     "title": "'우리도 당할라' 기업들 비상…주가 16% 치솟은 회사 정체 [한경우의 돈 되는 데이터]",
+     "title": "[2027 업종별 전망] ⑥ 제약·바이오 새 기회 여나...'JPM HC·바이오시밀러·M&A' 주목",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KemxNUUJxQ0Zmbmw5ci1JNGRHR19oT2ltbW1aWFlkT2paNmNka3prZThoZzBpVE5NZHhJdmlWYUUyaXRTcWtmekQtbkRTTnBMQ3JBdzBycVptdw?oc=5"
+     "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148310"
     },
     {
      "date": "12.14",
-     "source": "블로터",
+     "source": "뉴스웨이",
      "tag": "z",
-     "title": "[김형석의 프리Zoom] 코오롱티슈진 1000억 투자, ICS의 셈법",
+     "title": "기술이전·실적 성장에도···제약바이오 잇단 상장 철회 왜",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42a18zZWFhOWFsXzZKVFBYNFJMY3d0YjNrak50ZXJXNlcyOW5GSkptMjhpU2dZaFp0VDVrN3lQSnFScGc2eE0xOEtsVzZFdXFpVlJad1prdUx4bVlPWWYycl9pYkpNVjRP0gFsQVVfeXFMT0hBbUNjZW1XYm9KV0twRTBqVTVReWo3WmRwUy1UMXkyUERYWFFKRVNxYktUbWNaeGJtYXVkZHdwQW9LNk9pMHE3SndxTGZnUlZzeE0tX1VSTzd4M3E1ZWVud0MxNW5uTGxTbk1w?oc=5"
+     "url": "https://www.newsway.co.kr/news/view?ud=2026121112532644954"
+    },
+    {
+     "date": "12.14",
+     "source": "데일리팜",
+     "tag": "z",
+     "title": "소액주주 연대 힘 키우는 제약바이오, 경영권 판도 바꾼다",
+     "summary": "",
+     "url": "https://www.dailypharm.com/user/news/345664"
     },
     {
      "date": "12.13",
-     "source": "메디컬투데이",
-     "tag": "z",
-     "title": "에쓰씨엔지니어링, 바이오 자회사 셀론텍 510억원에 매각",
+     "source": "쿠키뉴스 on MSN",
+     "tag": "p",
+     "title": "바이오헬스 수출 최대 전망에도 제약주 부진…내년 반등 조건은",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yRTRUMXRLTEZDM3FIMXJscDNZd1Bvdk1jNm1QdmpmY0hCRTRqWWxSYXVuWGJBSzNMVXFvT0tyN3VUQ0t5UmFCc3BSVm1DSVFYd1NPSHlmbE5HRHlFNFVNcDBySHJPWnNZck9ZVg?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "경북신문",
-     "tag": "n",
-     "title": "코스피, 미국발 '삭풍'에 매도 사이드카 발동...삼전닉스 4∼6%대 하락",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WTENnQmlYLVdjVUhzZEEteGhCRWtOSy1lb0h1MUJkbDE3RmFaMWdyWjBCcHI3X2ZHbmxzMUNxSExLZVRXUUl3UlhSQWJQWTZRWnEwUGJMVTU?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "MTN 머니투데이방송",
-     "tag": "z",
-     "title": "공모 철회 바이오 속출…브리즈바이오에 쏠린 눈",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OQ3lGRXc4ZFhkMnZwUElkLTZDcWY0Vlp0b1JPY0dyZnhJcm5uN0pENHcyc1RUR2poMTFiZ2ZsUnIwRFJFN1pPdzVIN2d4WEUzaVg4Mk9RMXhtZ0ZVSjlF?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "약업신문",
-     "tag": "z",
-     "title": "상장 제약·바이오사 3Q 누적 평균 영업이익 코스피 1037억원, 코스닥 193억원",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTTm1tUHM4OXp4bnNhLWx1RzZ6dDlhOXZwY28wOFRxSTdKQS1kZkRGeUZKS1NQeDFEdTZFQ0hmMW1jRnZvaUxUNkFhbUFULVNMQzNwRDNQWWFpUi1yVzBrTzRaLVpzZw?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "매일일보",
-     "tag": "z",
-     "title": "[외형 성장의 함정] 삼아제약, 씨투스 제네릭에 실적 꺾여…호흡기 쏠림이 부른 저PBR",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94UHE5TnJWWjJaMDV2bkcxMG1xNl9waXFZN1NyTU1hNkx0QUNKQ18wenZaSVk0QVE4UWhjVnF0Q1RkbzFza0pDNDNuNzlOMFRCaDhheUFST3pWWmFRRGhCQkFIbnk?oc=5"
+     "url": "https://www.msn.com/ko-kr/news/other/%EB%B0%94%EC%9D%B4%EC%98%A4%ED%97%AC%EC%8A%A4-%EC%88%98%EC%B6%9C-%EC%B5%9C%EB%8C%80-%EC%A0%84%EB%A7%9D%EC%97%90%EB%8F%84-%EC%A0%9C%EC%95%BD%EC%A3%BC-%EB%B6%80%EC%A7%84-%EB%82%B4%EB%85%84-%EB%B0%98%EB%93%B1-%EC%A1%B0%EA%B1%B4%EC%9D%80/ar-AA2jqIau"
     }
    ],
    "stocks": [
@@ -451,75 +395,75 @@
    "name": "시장 전반",
    "keywords": "지수 · 수급 · 매크로",
    "summary": [
-    "외국인 투자자들은 이번 주에 2조 2,160억 VND를 순매도했으며, 호세 증권거래소(HoSE)에서 MCH 주식이 매도세를 주 (Vietnam.vn)",
-    "화신정공 3,635원 마감…코스닥 급락 속 19.57% 상승 (CBC뉴스)",
-    "외국인 던질 때 삼전닉스 베팅 순매수 1008억… 전주比 2배[1% 고수의 선택] (파이낸셜뉴스)"
+    "코스피 1.32% 상승 마감, 코스닥 3.71% 급등 (더리포트)",
+    "“코스피 팔고 코스닥 담은 외국인”…코스피 1.3%·코스닥 3.7% 상승 마감 (디지털데일리 on MSN)",
+    "코스피, 지난주 급락 딛고 반등…5,100선 마감 (연합뉴스)"
    ],
    "watch": "체크: 외국인 수급, 원/달러 환율, 미국 금리 경로",
    "news": [
     {
      "date": "12.14",
-     "source": "Vietnam.vn",
-     "tag": "n",
-     "title": "외국인 투자자들은 이번 주에 2조 2,160억 VND를 순매도했으며, 호세 증권거래소(HoSE)에서 MCH 주식이 매도세를 주도했습니다.",
+     "source": "더리포트",
+     "tag": "p",
+     "title": "코스피 1.32% 상승 마감, 코스닥 3.71% 급등",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdzI3S196TnpLUWJRNzJfdkdzaG8zcm9KM3R0YzY0UUc5TEcwY1d6VVV5SUY4MTVyTGo5ZndkbXJ4OTZGNTZEY0hhXzEycVpqb1FaRElCWTdFV2tjSjFBanpVY0ZLci1mS2NvMzVsaDZ5QWtCZU9aQ0YtSWlnd0xiTk56OV9aT3h2ZmFVZlJ3S1lvNUw5RThPSTN1V25adTJxT00zRW8xMzV3d0xEb24zNF93?oc=5"
+     "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94375"
     },
     {
-     "date": "12.13",
-     "source": "CBC뉴스",
+     "date": "12.14",
+     "source": "디지털데일리 on MSN",
+     "tag": "p",
+     "title": "“코스피 팔고 코스닥 담은 외국인”…코스피 1.3%·코스닥 3.7% 상승 마감",
+     "summary": "",
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%BD%94%EC%8A%A4%ED%94%BC-%ED%8C%94%EA%B3%A0-%EC%BD%94%EC%8A%A4%EB%8B%A5-%EB%8B%B4%EC%9D%80-%EC%99%B8%EA%B5%AD%EC%9D%B8-%EC%BD%94%EC%8A%A4%ED%94%BC-13-%EC%BD%94%EC%8A%A4%EB%8B%A5-37-%EC%83%81%EC%8A%B9-%EB%A7%88%EA%B0%90/ar-AA2jvl0n"
+    },
+    {
+     "date": "12.14",
+     "source": "연합뉴스",
      "tag": "z",
-     "title": "화신정공 3,635원 마감…코스닥 급락 속 19.57% 상승",
+     "title": "코스피, 지난주 급락 딛고 반등…5,100선 마감",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4OUdUTFZ5Z2p3ek81TnFJS05YWVlQMEVqdzRJZHFCTnI5MzNuWlo5Qk9COWh6WHpzeWUzTDFqa09NT1hrS1gxU19jYXcyeHJaODBheFBrSlU0YTJuRHFhQXBrbUN0VFc2?oc=5"
+     "url": "https://www.yna.co.kr/view/MYH20261214014200038"
     },
     {
-     "date": "12.13",
-     "source": "파이낸셜뉴스",
+     "date": "12.14",
+     "source": "서울신문",
+     "tag": "p",
+     "title": "[마감시황]코스피, 66.92포인트 오른 5131.24 마감…기관 순매수에 반등",
+     "summary": "",
+     "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235"
+    },
+    {
+     "date": "12.14",
+     "source": "조세일보",
+     "tag": "p",
+     "title": "코스피, 1.32% 오른 5130선 마감…코스닥 '이차전지株 강세' 상승",
+     "summary": "",
+     "url": "https://www.joseilbo.com/news/htmls/2026/12/20261214581771.html"
+    },
+    {
+     "date": "12.14",
+     "source": "위키트리 on MSN",
+     "tag": "p",
+     "title": "코스피 5131.24 마감…시총 상위 5개 종목 중 상승률 1위 기록한 '이곳'",
+     "summary": "",
+     "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EC%BD%94%EC%8A%A4%ED%94%BC-5131-24-%EB%A7%88%EA%B0%90-%EC%8B%9C%EC%B4%9D-%EC%83%81%EC%9C%84-5%EA%B0%9C-%EC%A2%85%EB%AA%A9-%EC%A4%91-%EC%83%81%EC%8A%B9%EB%A5%A0-1%EC%9C%84-%EA%B8%B0%EB%A1%9D%ED%95%9C-%EC%9D%B4%EA%B3%B3/ar-AA2jutDp"
+    },
+    {
+     "date": "12.14",
+     "source": "브릿지경제 on MSN",
+     "tag": "p",
+     "title": "[마감시황] 코스피, 美 반도체주 반등에 5130선 회복…코스닥 3.71% 상승",
+     "summary": "",
+     "url": "https://www.msn.com/ko-kr/news/other/%EB%A7%88%EA%B0%90%EC%8B%9C%ED%99%A9-%EC%BD%94%EC%8A%A4%ED%94%BC-%E7%BE%8E-%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A3%BC-%EB%B0%98%EB%93%B1%EC%97%90-5130%EC%84%A0-%ED%9A%8C%EB%B3%B5-%EC%BD%94%EC%8A%A4%EB%8B%A5-371-%EC%83%81%EC%8A%B9/ar-AA2jvcvT"
+    },
+    {
+     "date": "12.14",
+     "source": "YTN on MSN",
      "tag": "z",
-     "title": "외국인 던질 때 삼전닉스 베팅 순매수 1008억… 전주比 2배[1% 고수의 선택]",
+     "title": "[속보] 코스피, 1.32% 오른 5,131선 마감",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwT3BWVjhRMWc1TUVvVGZfNC1MQllUNHNublhzS3FRMmZyQWU0RGdjNkt3eVhmU1E2MnZRY1FFb2M1OWZZZVJMUXNCN05hRjI3ak5femNZRGwtQQ?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "경향신문",
-     "tag": "z",
-     "title": "산타는 해를 넘겨 왔다···코스피 ‘산타 랠리’는 연초에?",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkMDNIZVFVY3ZrU1I5S0J0ZTA4cTBlV09TNmhhZlRBeTgxMGlrZl9xbGdicGF0aEdGWUNFSG0wUVpUN1p4ZzV1eEsyaU9Nbmg5NHppWUdfQ3NSTEY2aDFr?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "Vietnam.vn",
-     "tag": "n",
-     "title": "지난 4년간 외국인 투자자들은 베트남 증권을 순매도하여 총 144억 달러의 수익을 올렸습니다.",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmlleXhqZTJUUTlrbGFIT1B4SHprWEx5ajh4Y0docGNjdUhkNjN2OWp4SGNrcW04TkR6ZDhJNDV5YVZLR2FEZ2VMNmxUWjJfTS1rczhaamJfUE1WZzBXN3A0VG80RXJncTdxdTB6OHQ0UFliRjBKZFdRLU5Zc0NzUzl2YmV5ZUZ4Y3hMYnhiZjF3Uk9qTEE?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "굿모닝베트남미디어",
-     "tag": "n",
-     "title": "[증시] 호찌민 증시서 올해 외국인 53억 달러 순매도… 마산컨슈머에 매도 집중",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DY081WVZhT3ItZnBhbnFlUzVoYm8tWWlrN3lpY1V6a21UWjc1ZW5QMDNqaXJ2QnFWVDg2aFR4T1hZR2lhX0RzLUZKcVdMeWNWSHllU2IwNGNZWjF2aVRnc3EyRHgybHQxdVRsU1ZQX0M?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "데일리25",
-     "tag": "n",
-     "title": "삼성전자 17만원대·SK하이닉스 116만원대로 추락…외국인 2.7조 매도, 코스피 5000선 위태",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50U2k1dVJZLVlvTDRqaE1fMTRCQWg0THNtT21aLVFWeDRscXpPQUcyWjNOS3N1aVhVbGV6RlR0MVJpcmNscVVYSktUb3d6MGFJMG5ndlpDT0J5RENGbUY0OHU3T0xOeGJ3bF8yUUd3?oc=5"
-    },
-    {
-     "date": "12.11",
-     "source": "OBC 뉴스",
-     "tag": "n",
-     "title": "채권｜증시 급락에 국고채 금리 일제히 뚝",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93dy1qdDZwaHBLdmFGSUFiUkhLVXd3UnVEclRDZDYxQmpGZklQUkgwZ0k0SVltb3pkTm5ySEJJdGpScmdaek5sak1ZQlFRTGVjRXkxOTVjeHVMV0VQVEZ0Y3l5TnJnYWsxc1E?oc=5"
+     "url": "https://www.msn.com/ko-kr/news/other/%EC%86%8D%EB%B3%B4-%EC%BD%94%EC%8A%A4%ED%94%BC-132-%EC%98%A4%EB%A5%B8-5131%EC%84%A0-%EB%A7%88%EA%B0%90/ar-AA2jv4Ks"
     }
    ],
    "stocks": [
@@ -540,75 +484,51 @@
    "name": "원전",
    "keywords": "SMR · 원전 수출 · 체코",
    "summary": [
-    "한수원, 건식저장시설에 1조4579억…원전 포화 막는다 (에너지안전신문)",
-    "코오롱티슈진, 주간 종가 8730~1만3260원 등락…전주 대비 10.65% 하락 (비건뉴스)",
-    "우리기술 8,500원 마감…3분기 누적 영업손실 106억·전환신주 223만주 상장 예정 (CBC뉴스)"
+    "원전주 수주 기대 커지는데…상환 압박에 지금 팔아야 하나? (아시아경제)",
+    "원전주 일제히 약세…두산에너빌리티 4%대 하락, 애프터마켓선 낙폭 줄어 (CBC뉴스)",
+    "“원전주 충분히 떨어졌다”…투자전략 다시 짜보니 (한국경제)"
    ],
    "watch": "체크: 해외 원전 수주 발표, SMR 정책·인허가 일정",
    "news": [
     {
      "date": "12.14",
-     "source": "에너지안전신문",
-     "tag": "z",
-     "title": "한수원, 건식저장시설에 1조4579억…원전 포화 막는다",
+     "source": "아시아경제",
+     "tag": "p",
+     "title": "원전주 수주 기대 커지는데…상환 압박에 지금 팔아야 하나?",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Q3h2VE9SSHA2UlpUT1E2STl3TWlneUNfbjNrVXllS1ZLTHhzNHlRcVl5dUtZVjRscXRFaHhRODhHRmozdlByRlJBYldiT0NydGJiNzcwajkyUEtMeHVPU0N3RWw?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "비건뉴스",
-     "tag": "n",
-     "title": "코오롱티슈진, 주간 종가 8730~1만3260원 등락…전주 대비 10.65% 하락",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sVEVwZW9iY1dSNFlrNXF0RGw3WW5qd0FUWWRKZ2REX1huYVVuWUlQaktUbFoxLTJHemNpYnpOWVVfbU05STAxV2lnSWF5WG5xR0NDVmdGVFMxcERWSkgwcFV4VVVZZw?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "CBC뉴스",
-     "tag": "z",
-     "title": "우리기술 8,500원 마감…3분기 누적 영업손실 106억·전환신주 223만주 상장 예정",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YUjc0WlVDOHgwby1zQm1KZHNfVHZlOGV0aWFDTmpRQlFxOWNZa2d1cTRlZVhJVVd1X011emNBQzNnZkJrQWF2SU1CdHdqNmsyY0pDNWxjbkxuRGE2R1BLSGIyUERvOGdZ?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "전기신문",
-     "tag": "z",
-     "title": "김정관 산업부 장관, 자원경제학회 에너지대상 수상",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVQndhSlpwdVdsWGd6U2F4SHpIdFNPSkFrakZkWWIzWDNuYjBWd0F6R2JndHJtQWMwMVBZTkdQLWdIQ0o4NklhSkR0ckhCbVdzd3pjN3pOTTBXa1A0UW0xeHZNak1GbWFLdVAwYdIBcEFVX3lxTE1QS29iNzZpUHlqd0hyOGhPU1RlTE9qY3RZVUdmRVlkTDU0bW10T3JSWjhIeXhKZ0xWSUJMdjJaZzV0anBldkZDZVNpaHZwTTB4anRMQnJQbTl4UEFBUVktYUdETmdidF90Z3BvZlVaTlI?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "전민일보",
-     "tag": "z",
-     "title": "전주완산소방서, 하반기 119HERO 구급대원 4명 선발...전문응급처치 역량 빛나",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZN0V4Wm9nUW1lSWdPYm03VHVvYmNVaHgtRGZqTGVLbzZYbms5dnpkSXZqNDc5dTRtN3hic2JIWXc2aWhvVm5QMTVHOVNyNVU2c0d1YmlaaVVvTTJaZ3NKOEJCY0NmQQ?oc=5"
+     "url": "https://view.asiae.co.kr/article/2026121114302509553"
     },
     {
      "date": "12.13",
      "source": "CBC뉴스",
-     "tag": "z",
-     "title": "한국전력·두산에너빌리티 등 원전 관련주 9종목 희비…코스피 급락 속 3종목 주간 상승",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aM1Eza0dnVlZuU0tHZG9sQWFTb0lPT3hZZDJWd1ViUWZOR3lfMVVMMVczNGRFRXZ6cHZiWGVxT2JPMEQxczNLM0V3QWNTSDVlV0JoM3FmelpSSG9ZUEM3NXJoSjN6cjdS?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "세계비즈",
      "tag": "n",
-     "title": "[김부장의 사진 talk talk] 주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+     "title": "원전주 일제히 약세…두산에너빌리티 4%대 하락, 애프터마켓선 낙폭 줄어",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIOU1wQ1VzRjlIRGczMFdjaE1NcWd2akhpems1Z3Zrd25KMmtyZzlQNU9QOWNWNXRBRWcyUUZ4UnQ3MTVHOUVSekRvNlVZNUVGS2Jlam82anhMZTVl?oc=5"
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635826"
     },
     {
-     "date": "12.13",
-     "source": "전라매일",
+     "date": "12.12",
+     "source": "한국경제",
      "tag": "z",
-     "title": "전주작은도서관, 세대를 잇는 ‘사람책’ 출간",
+     "title": "“원전주 충분히 떨어졌다”…투자전략 다시 짜보니",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RS3ZjV1dQMFdiMHBNcmZRY0tlRlhYWXB2LVlJTEY2ZWl5MGNwc3VhNWM1NDdNUFNDRGlXSHhiS3YzbkQ5MTFEV3lLcXJPcmk5ekE?oc=5"
+     "url": "https://www.hankyung.com/article/202612114710i"
+    },
+    {
+     "date": "12.11",
+     "source": "한국경제",
+     "tag": "z",
+     "title": "원전주, 북미·유럽 사업 협력 추진…투자 기회를 살필 자금 계획은?",
+     "summary": "",
+     "url": "https://www.hankyung.com/article/202612113465a"
+    },
+    {
+     "date": "12.11",
+     "source": "파이낸셜뉴스",
+     "tag": "p",
+     "title": "두산에너빌리티, '원전 3기' 발주 기대…가스터빈도 해외서 약진",
+     "summary": "",
+     "url": "https://www.fnnews.com/news/202612110904195682"
     }
    ],
    "stocks": [
@@ -649,75 +569,75 @@
    "name": "로봇",
    "keywords": "휴머노이드 · 협동로봇 · 감속기",
    "summary": [
-    "로봇 ETF 12% 오를 때...반도체 레버리지는 17% 급락 [주간 ETF] (매일일보)",
-    "로봇주 강세 이어져…케이엔알시스템 등 상승 [애프터마켓 리뷰] (SBS Biz)",
-    "에스피지·에스비비테크 한 주 새 20%대 급등…美 공급망 재편 기대에 로봇株 질주 (서울경제)"
+    "하나證 코스닥, 연말부터 코스피와 수익률 격차 좁힐 것…로봇주 주목 (조선비즈 on MSN)",
+    "CES 온다… 휴머노이드 ETF 한달새 30% 수익률 (파이낸셜뉴스)",
+    "CES 기대감에 로봇 ETF 날았다…한 달 새 30% 안팎 급등 (파이낸셜뉴스)"
    ],
    "watch": "체크: 대기업 휴머노이드 투자·협력 발표, 테슬라 옵티머스 소식",
    "news": [
     {
      "date": "12.14",
-     "source": "매일일보",
-     "tag": "n",
-     "title": "로봇 ETF 12% 오를 때...반도체 레버리지는 17% 급락 [주간 ETF]",
+     "source": "조선비즈 on MSN",
+     "tag": "z",
+     "title": "하나證 코스닥, 연말부터 코스피와 수익률 격차 좁힐 것…로봇주 주목",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OVlBwbXdTbDBYeHdqMi10Wjh6bk5KQXEyN29DTW4tS0RlbFZGM3pMcFc5MFhqU2FXTDJLMF9NSjhpOGdWMHR2NGNSZlVudFRkTXhJOE1zbkZIeURmRU8ySldHSkQ?oc=5"
+     "url": "https://www.msn.com/ko-kr/news/other/%ED%95%98%EB%82%98%E8%AD%89-%EC%BD%94%EC%8A%A4%EB%8B%A5-%EC%97%B0%EB%A7%90%EB%B6%80%ED%84%B0-%EC%BD%94%EC%8A%A4%ED%94%BC%EC%99%80-%EC%88%98%EC%9D%B5%EB%A5%A0-%EA%B2%A9%EC%B0%A8-%EC%A2%81%ED%9E%90-%EA%B2%83-%EB%A1%9C%EB%B4%87%EC%A3%BC-%EC%A3%BC%EB%AA%A9/ar-AA2jxKym"
     },
     {
      "date": "12.14",
-     "source": "SBS Biz",
-     "tag": "p",
-     "title": "로봇주 강세 이어져…케이엔알시스템 등 상승 [애프터마켓 리뷰]",
+     "source": "파이낸셜뉴스",
+     "tag": "z",
+     "title": "CES 온다… 휴머노이드 ETF 한달새 30% 수익률",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lUjdRenhpMkFyTmw2ckFLeTE3c3Vsd0oydkkxM1ZmLThMeWJQXzdpa0pNeUxrMGhZbk9XZTlHSVhiMUxqajZrZGJxbnc1VmNLeXJR0gFYQVVfeXFMTVlldk5lR1UwYXdCRXBQQjZ0aXlGQVlTa0R1Qk1XRy04X215aWNOeEJmZWVtYWpJdGhSMlJLLUVmU3JsRlJkY0s1TlNreHNTZmR0YUZoUmcwVg?oc=5"
+     "url": "https://www.fnnews.com/news/202612141817567558"
+    },
+    {
+     "date": "12.14",
+     "source": "파이낸셜뉴스",
+     "tag": "p",
+     "title": "CES 기대감에 로봇 ETF 날았다…한 달 새 30% 안팎 급등",
+     "summary": "",
+     "url": "https://www.fnnews.com/news/202612141558553314"
+    },
+    {
+     "date": "12.14",
+     "source": "서울경제TV on MSN",
+     "tag": "p",
+     "title": "로봇주 분명히 경고합니다...지금의 상승에 안나오면, 지옥 본다",
+     "summary": "",
+     "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EC%9D%BC%EB%B0%98/%EB%A1%9C%EB%B4%87%EC%A3%BC-%EB%B6%84%EB%AA%85%ED%9E%88-%EA%B2%BD%EA%B3%A0%ED%95%A9%EB%8B%88%EB%8B%A4-%EC%A7%80%EA%B8%88%EC%9D%98-%EC%83%81%EC%8A%B9%EC%97%90-%EC%95%88%EB%82%98%EC%98%A4%EB%A9%B4-%EC%A7%80%EC%98%A5-%EB%B3%B8%EB%8B%A4/vi-AA2jwnGm"
     },
     {
      "date": "12.13",
-     "source": "서울경제",
-     "tag": "p",
-     "title": "에스피지·에스비비테크 한 주 새 20%대 급등…美 공급망 재편 기대에 로봇株 질주",
+     "source": "파이낸셜뉴스",
+     "tag": "z",
+     "title": "빚투 몰린 로봇주…코스닥 신용융자 증가종목 1~3위 싹쓸이",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FajFIcVNmOFpLUmZhYjRwN3llMEx1ZDhvcWZnUFV0SmNRSER4cnpacTdxa3A3WGo1WDhoMHllTEotUC1BUW5DeWtZX1FIV0FOS3fSAVNBVV95cUxNaWxGSmlRQ1hSd3pQY2dCcVBKUnV0SFk5TDAxT1dfWnhNU1NOSUstb2dtSklSQ0dKLUUtdno4dlgxNmxrMUR4ZnVzc2NZS1BaNFVJTQ?oc=5"
+     "url": "https://www.fnnews.com/news/202612131831022163"
     },
     {
      "date": "12.13",
-     "source": "아시아투데이",
+     "source": "아시아투데이 on MSN",
      "tag": "z",
      "title": "CES가 당긴 투자 시계… 연말 증시 달군 휴머노이드 ETF",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ieDFfb01tTzdzSk9xbXljM1BHOURlQ0xjZHZLT0RMY3VUOGNzaE5tRlFxRG05OUVVa2JiMVc5dFo0SFZZbVI2SUFSTWRjZHF0R3lLR0cwR3lrT1RvRFRpM2ZjczAwU0hQZnpPU3ln?oc=5"
+     "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/ces%EA%B0%80-%EB%8B%B9%EA%B8%B4-%ED%88%AC%EC%9E%90-%EC%8B%9C%EA%B3%84-%EC%97%B0%EB%A7%90-%EC%A6%9D%EC%8B%9C-%EB%8B%AC%EA%B5%B0-%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C-etf/ar-AA2jrrXC"
     },
     {
-     "date": "12.13",
-     "source": "CBC뉴스",
-     "tag": "n",
-     "title": "휴림로봇, 14일 투자경고 해제 예정…52주 최고가 대비 71% 하락",
+     "date": "12.11",
+     "source": "연합뉴스",
+     "tag": "p",
+     "title": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합)",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2NjNra1BCUTYwWVdLY2cxcWdQLVBCbTlyVjUtY0gwNFZjSkRYMmYyMTBkZ0hvWHdoNEpta3FDU0RJMlVBRUNUcmhWcDZCQ0dFUDhnM0VJd0NjaWs2R25vLUhrTEprTDFa?oc=5"
+     "url": "https://www.yna.co.kr/view/AKR20261211080851008"
     },
     {
-     "date": "12.13",
-     "source": "네이버 프리미엄콘텐츠",
-     "tag": "z",
-     "title": "삼성 이재용 가세하는 휴머노이드 경쟁…현대차 정의선, 수익성 시험대",
+     "date": "12.11",
+     "source": "연합뉴스",
+     "tag": "p",
+     "title": "[특징주] 코스피 하락에도 AI·로봇주 강세 지속…CES 기대감?",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcU5kTzJHZFRRbGdnTmdtNnVwTDZrOXZlT0RuZTgxc01Od3ozSXNEdXpMZlVwUXlhUV9FY2VsMmpNcFpjOWswM0MxaTdLT2UxWEpLTzh3Q0w4SUwyRnp5NVlOZlh0emVheWltTTBfTXBnZGx6eDlXZGxSZEZCVEZydkt5LVVlYi1KWGk1WVlYZFloZw?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "한국경제",
-     "tag": "n",
-     "title": "폭락장에 삼성전자 쓸어 담은 부자·초고수…전력·로봇·금융주도 ‘찜’",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtUHF3NDR5eTQ4bHBkUEc0STB1MGh4UDRYbXR4SGlZbmJvak54ZW4zTEJfak94Nm8zUTBhTmZtVEZoRmhoZWJ1ajgyZzNIOVZiaHg2MG9rd0xKZw?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "머니투데이",
-     "tag": "z",
-     "title": "'삼성도 로봇', CES 앞두고 달리는 휴머노이드 ETF… 한 달 수익률 30%",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kLWdlamVIUE1XRUlBUHRQNVg1U3N4akdydi1TRXRhNWtra2ppZVBvdS00R0I3VmdfUnBTSlU3OTNLVjdteWRPT1ZMSkZVLVhPZzBWSUhxLWFtaF9fMUQ5RGloR3Y4Yzc20gFuQVVfeXFMT1Rid2F2M0h2RTMtWHpybjBaakYzMW1QbjhNQlRXQXVpYzRUWGdRNmczX0VaUmh0TUJ4ckVQS3ltTkI3MEJYM3lrQWlsWVVSMV9SakkzVTY5SVQzVWVJOWFDTFFwa2JGTnlUM2tNdWc?oc=5"
+     "url": "https://www.yna.co.kr/view/AKR20261211080800008"
     }
    ],
    "stocks": [
@@ -753,35 +673,27 @@
    "name": "조선",
    "keywords": "LNG선 · 수주 · 미국 MASGA",
    "summary": [
-    "[아듀2026] 조선3사, 슈퍼사이클에도 中공세·노조갈등에 불안 (IT조선)",
-    "K-조선, 친환경·고부가 '쌍끌이' 수주…연간 500억달러 육박 (매일일보)",
-    "올해 수주 호황에도 목표가 줄하향…내년 조선주 반등할까 (매일일보)"
+    "[아듀2026] 조선3사, 슈퍼사이클에도 中공세·노조갈등에 불안 (IT 조선)",
+    "[취재후일담] 기다렸던 미국 LNG선 특수 온다…K조선, 새 호황의 서막 (아시아투데이)",
+    "조선주 약세…한화오션·삼성중공업 등 새주 주가 향방은? (CBC뉴스)"
    ],
    "watch": "체크: 신규 선박 수주 공시, 미국 조선 협력(MASGA) 진행",
    "news": [
     {
      "date": "12.14",
-     "source": "IT조선",
+     "source": "IT 조선",
      "tag": "z",
      "title": "[아듀2026] 조선3사, 슈퍼사이클에도 中공세·노조갈등에 불안",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NMXUwTFJ5M3U2aFRSUGM3eVA0UXhZTnROT3Z4ckdYYlpuLUdLVFlYQzZPOGdZbkczdmJkSEJQUlp3T3pkLVN5ZG9qLWRFMHF6T0puQmFwMU0tbkI2ZHlUYkRuVnFqSFdBS2s2b2l1WmLSAXRBVV95cUxOeG5fRHBLWXhfcWdLVDVoaFAxN1ZMY3RJNm5aMGk0X1ZGRWc3VGRZUnYwWVBTQ3RXSlNaS05wVFpFeWhBcUU3RGFNaHE3Z1dXaWlpRVI1N1g5VERVay01ZFBTZkE0UlpLQXlkUmk1OHBJaFU2ag?oc=5"
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003179"
     },
     {
-     "date": "12.13",
-     "source": "매일일보",
-     "tag": "p",
-     "title": "K-조선, 친환경·고부가 '쌍끌이' 수주…연간 500억달러 육박",
+     "date": "12.14",
+     "source": "아시아투데이",
+     "tag": "z",
+     "title": "[취재후일담] 기다렸던 미국 LNG선 특수 온다…K조선, 새 호황의 서막",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZM3N4VDFNVjF2bXVFeFVrOTd6dmpPMmdFQ2I0VTdBNmdmVDNIZFdLd01aVUpxRHFqTWdpU2hOYWptNzZVdWVhalU4bmZGM0dxMGgxZjhzMnViTUJEeEJtb24ydDE?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "매일일보",
-     "tag": "p",
-     "title": "올해 수주 호황에도 목표가 줄하향…내년 조선주 반등할까",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbVJ3U0RFSzRXRDhjVVdnb1o1cmVRRGJKUkRQTHZWTmgzYVVTQ0kzU3RLLUpnZDhTVGFmOWtpWnZ1c1lsSFhUNVE5bDBFQ2RuWk1pajE2Z2poMXUyblRPRV84ZGw?oc=5"
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005491"
     },
     {
      "date": "12.13",
@@ -789,39 +701,39 @@
      "tag": "n",
      "title": "조선주 약세…한화오션·삼성중공업 등 새주 주가 향방은?",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GN05WWWJtckF0OElvdUVSTWxPVXhwRndKR0EzeXVWbmQ1Sm1vdXdUYkJjNTVodThEYjl1Z1VLWWNza1dEQVpJMi1hYWw4bjg5Nk5ON1ByWkNyM1FoQVVKTTNBRHNTMkxr?oc=5"
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635834"
     },
     {
      "date": "12.13",
-     "source": "더페어",
+     "source": "더페어뉴스",
      "tag": "z",
      "title": "[증시 프리즘] 연말 배당주·수주 기반 방산·조선주, 급락장 속 하방 방어력 과시",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xdHozbVl4UjY5aEctVXZpM3B6cHZKMjZYNm9QSFZINTRVdFpzbUlMQWtUUTJ3YTU4MVBTeUlrdkhsMkpPbmlTeWN3R2lETlAwck16UHNjTTN2OEdLcWw3N0FYTGhuVVM2TWRRS2xsSkNfV3pr0gF0QVVfeXFMTXF0ejNtWXhSNjloRy1VdmkzcHpwdkoyNlg2b1BIVkg1NFV0WnNtSUxBa1RRMndhNTgxUFN5SWt2SGwySk9uaVN5Y3dHaUROUDByTXpQc2NNM3Y4R0txbDc3QVhMaG5VUzZNZFFLbGxKQ19Xems?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "스페셜경제",
-     "tag": "z",
-     "title": "태광산업, 케이조선 인수 철회…한국카본은 계속 추진",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lTkRXOFdBNEtBckEtcmdja3lXN3lSbjlMZkRHYWdCbmhUSWRSZFl2Q1FUSE54X3U4cGZUTGpYMldJV1VpbURmQ2VVWF84blIxcUNRZEFQYzRmREkxa0NMeHpPWC03cWFBN25aag?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "유스연합",
-     "tag": "z",
-     "title": "[한국IT산업뉴스 인물인터뷰] 수페그린협동조합 조선주 이사장, 오 수막새로 파리 메종앤오브제 문을 두드리다",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nZXBtc294d3V2VEtiOF9NWVhqUThKWlk3R0NUZDlOTFYxU2UzQUloZFdZVXRENjR3UC0td01vbjRtbnJGQ0xVeWZyMjhZVXV2R3Vn?oc=5"
+     "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97384"
     },
     {
      "date": "12.11",
-     "source": "네이버페이 머니스토리",
-     "tag": "n",
-     "title": "AI 유동성 위기에 코스피 5% 급락, 항공·조선 선방",
+     "source": "서울경제",
+     "tag": "z",
+     "title": "태광산업, 케이조선 인수 철회…“한국카본과 투자 조건 이견”",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KWHBjeDlxSmhCbWNIM2dSNXZYZmpBZEN4Qmg0YUV3d3lfck9qNzFONWxiaFB6V19ZNGQ5VTBzT0M0bXRUZkNWU3RqcGVWeXdGMkVhYUROLVBidw?oc=5"
+     "url": "https://www.sedaily.com/article/20125765"
+    },
+    {
+     "date": "12.11",
+     "source": "yhtoday",
+     "tag": "p",
+     "title": "K-조선, LNG선 앞세워 연말 스퍼트…수주 62조 돌파 '목표 눈앞'",
+     "summary": "",
+     "url": "https://www.yhtoday.co.kr/news/articleView.html?idxno=79357"
+    },
+    {
+     "date": "12.11",
+     "source": "Queen",
+     "tag": "p",
+     "title": "K-조선, 연말 수주 랠리…LNG운반선 앞세워 올해 62조원 넘겨",
+     "summary": "",
+     "url": "https://www.queen.co.kr/news/articleView.html?idxno=467801"
     }
    ],
    "stocks": [
@@ -857,19 +769,35 @@
    "name": "AI 전력",
    "keywords": "변압기 · 전선 · 데이터센터",
    "summary": [
-    "[2026 LS그룹 10대 뉴스] 구본규·구원경 등 오너 3세 보폭 확대...K전력기기 슈퍼 사이클에 실적·수주 '好好' (소비자가 만드는 신문)",
-    "AI 서버 전력 공급 54V→800V…K부품·전력기기 새 시장 열린다 (이투데이)",
-    "엔비디아·브로드컴에 힘 싣는 월가…삼전·하이닉스·변압기주 ‘훈풍’ 분다 (핀포인트뉴스)"
+    "美 전력망 빗장 풀렸다…LS일렉트릭·대한전선, '제2의 슈퍼사이클' 올라타나 (핀포인트뉴스)",
+    "12월 증시 출렁이자 공매도 잔고도 불어났다…반도체·전력기기 집중 (디지털타임스 on MSN)",
+    "가온전선 美 자회사 LSCUS, 수주급증에 내년 매출 목표 2兆로 상향 (블로터)"
    ],
    "watch": "체크: 미국 변압기 수주·증설, 데이터센터 투자 발표",
    "news": [
     {
      "date": "12.14",
-     "source": "소비자가 만드는 신문",
-     "tag": "p",
-     "title": "[2026 LS그룹 10대 뉴스] 구본규·구원경 등 오너 3세 보폭 확대...K전력기기 슈퍼 사이클에 실적·수주 '好好'",
+     "source": "핀포인트뉴스",
+     "tag": "z",
+     "title": "美 전력망 빗장 풀렸다…LS일렉트릭·대한전선, '제2의 슈퍼사이클' 올라타나",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xWlZlNXIySXJKUDljcmVWNXliR2E2ckhoOEE2cmVJaWt5X2NVaHI2aXRkSDhUZmQycGpMLUU4WU9GTGY4UUhuSjg3aVpPVWVWVWF4MjRxbGMwRFpMejhkeVc2NWhMcjlmSklpTkVXV1hCSTQ?oc=5"
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514082"
+    },
+    {
+     "date": "12.14",
+     "source": "디지털타임스 on MSN",
+     "tag": "n",
+     "title": "12월 증시 출렁이자 공매도 잔고도 불어났다…반도체·전력기기 집중",
+     "summary": "",
+     "url": "https://www.msn.com/ko-kr/news/other/12%EC%9B%94-%EC%A6%9D%EC%8B%9C-%EC%B6%9C%EB%A0%81%EC%9D%B4%EC%9E%90-%EA%B3%B5%EB%A7%A4%EB%8F%84-%EC%9E%94%EA%B3%A0%EB%8F%84-%EB%B6%88%EC%96%B4%EB%82%AC%EB%8B%A4-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%84%EB%A0%A5%EA%B8%B0%EA%B8%B0-%EC%A7%91%EC%A4%91/ar-AA2juDeg"
+    },
+    {
+     "date": "12.14",
+     "source": "블로터",
+     "tag": "p",
+     "title": "가온전선 美 자회사 LSCUS, 수주급증에 내년 매출 목표 2兆로 상향",
+     "summary": "",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=681260"
     },
     {
      "date": "12.14",
@@ -877,15 +805,7 @@
      "tag": "z",
      "title": "AI 서버 전력 공급 54V→800V…K부품·전력기기 새 시장 열린다",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KQWJMZzZCUDdpUEZ2a2pUc1g3em9CX29GanI2eEItdE85RE9jVEdhQUtNMG8tZmlscXRjOWUzTldZbGNMVWJQQ29adVhtUkJBaGVRWg?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "핀포인트뉴스",
-     "tag": "p",
-     "title": "엔비디아·브로드컴에 힘 싣는 월가…삼전·하이닉스·변압기주 ‘훈풍’ 분다",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sYkVUdDBrbF9iNUJwOWRNZU85SjVOTWVQd2o5dGRWZ0lZc0U4Q1otTFZock1KWHVoa3NBMWFqRUhKblhRVnRoNWJaV1hhZ0w5QUdpRFFHSEo1Wkp5clNpdVFfUkdFblFHZ2dQOWVaMnJxZzU3WTN30gF3QVVfeXFMTmxiRVR0MGtsX2I1QnA5ZE1lTzlKNU5NZVB3ajl0ZFZnSVlzRThDWi1MVmhyTUpYdWhrc0ExYWpFSEpuWFFWdGg1YlpXWGFnTDlBR2lEUUdISjVaSnlyU2l1UV9SR0VuUUdnZ1A5ZVoycnFnNTdZM3c?oc=5"
+     "url": "https://www.etoday.co.kr/news/view/2659892"
     },
     {
      "date": "12.13",
@@ -893,39 +813,7 @@
      "tag": "p",
      "title": "[전력망의 승부수]① AI 데이터센터가 바꾼 가온전선…북미 수주 1조원 시대",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UQlpJN3pacFpiUExmUHJTMmNCdUROZzJFRGEtSnNxOWNqVU1ObGJaaXYxQ1owWGNrSl9RVGFKaG9BVGNLQjVaSDJqT1lqeWs5X0dZZVJqNHpkczFpLWc?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "아시아타임즈",
-     "tag": "z",
-     "title": "[전력망의 승부수]③ 송전부터 배전까지…가온전선, 북미 전력망 기업 도약",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hREh1ZDNwT2pqcDlLZENFUWQxeDktTU8yLVJPOExDZGZaRWpHMk9hZHlVekR2em5hZUN0UVNTVV9OWDNFcl9yWHRYZzQ1cmJ2a29HS1FPb0hNdkMyZHc?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "아시아타임즈",
-     "tag": "z",
-     "title": "[전력망의 승부수]② 미국에 뿌리내린 가온전선…현지 생산으로 성장 가속",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WSTAyb1hMOEI5UU9qbVZFZGxDeXY5WWNvU1FrVTJuTnpLcTNtQW1SYk4wVzNsMnZSWDJHeHprb1hSNHFZdWVhNHVXTEVub1Y1cXdubUVMX2ptS09jVlE?oc=5"
-    },
-    {
-     "date": "12.11",
-     "source": "전자신문",
-     "tag": "p",
-     "title": "로베코자산운용 “한국 주식 비중 확대”…방산·조선·전력기기 주목",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LN1NxODliZWpqM3ZxMDdUMHQxRmgybVUtbFdZMWFGQVJMbnVsY2ZEbHdPVWlZTGRwMlAwVGJWeFZRY09semJkZTlHd1JUUQ?oc=5"
-    },
-    {
-     "date": "12.11",
-     "source": "투데이코리아",
-     "tag": "z",
-     "title": "[아듀! 2026] 전력 슈퍼사이클 탄 LS, DC 앞세워 미래시장 선점 나서",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qbFRiQkNwMmtIZms5VTRqSnJERnhxeE14ZU02cF9LR21kckthbEdxRjZuLTJzNEpwV3JsMlF3M3VncDNlb0YtNkxaX2tWVHFGd2phVUtFWFk4ME5oTTl1RXhqYkxUOHI0Z2VrMjJ2bkc?oc=5"
+     "url": "https://www.asiatime.co.kr/article/20261213500024"
     }
    ],
    "stocks": [
@@ -966,43 +854,59 @@
    "name": "금융·은행",
    "keywords": "밸류업 · 배당 · 금리",
    "summary": [
-    "하나증권 “은행주 6% 급락은 과민반응…카카오뱅크·BNK금융 최선호주” (팝콘뉴스)",
-    "저평가 기업 명단 공개 효과…금융지주·지주사 주가 재평가 기대 (핀포인트뉴스)",
-    "금리 올렸는데 은행주가 무너졌다… ‘침체 경고등’ 켜지나 (경북매일)"
+    "[4대금융 CEO 인사지도①] 리딩금융 쟁투, KB-신한의 선택은 '파격과 안정' (뉴스투데이)",
+    "4대 금융지주, 순익 20조 시대 열까…녹록지 않은 4분기 (비즈워치 on MSN)",
+    "한미 금리 올렸는데 은행주 9% 급락 … 예대마진의 공식이 깨졌다 (뉴데일리 경제)"
    ],
    "watch": "체크: 기준금리 결정, 주주환원(배당·자사주) 발표",
    "news": [
     {
-     "date": "12.14",
-     "source": "팝콘뉴스",
-     "tag": "n",
-     "title": "하나증권 “은행주 6% 급락은 과민반응…카카오뱅크·BNK금융 최선호주”",
+     "date": "12.15",
+     "source": "뉴스투데이",
+     "tag": "z",
+     "title": "[4대금융 CEO 인사지도①] 리딩금융 쟁투, KB-신한의 선택은 '파격과 안정'",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1V05pNXpVWmFqN3BOSVF2bi0wMG0zV3VLNUVhdk84MHgway1rTm5wOGVmcjZzbDBYRWNQalBYb3NPZ05jQ1k1UnBXZ3dGNENGTVRYRUg3M0JzX25YaERVYThnS1lEQnk5bmkybnByd9IBckFVX3lxTE4tV0x5YTRabVZzcVh6YXJtM1RlUm05MzhFUzBxUWJ3anJTM2NfRjRlcVZqTnVLZjQwOXl5OUJaZUFLbEJIVld2VkNjU0lHTmdVbTRhX3BNbU5yRXhQVDFGc2FGRFU1NDJJa1ZTTXpCNzBKZw?oc=5"
+     "url": "https://www.news2day.co.kr/article/20261214500269"
+    },
+    {
+     "date": "12.15",
+     "source": "비즈워치 on MSN",
+     "tag": "z",
+     "title": "4대 금융지주, 순익 20조 시대 열까…녹록지 않은 4분기",
+     "summary": "",
+     "url": "https://www.msn.com/ko-kr/money/other/4%EB%8C%80-%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC-%EC%88%9C%EC%9D%B5-20%EC%A1%B0-%EC%8B%9C%EB%8C%80-%EC%97%B4%EA%B9%8C-%EB%85%B9%EB%A1%9D%EC%A7%80-%EC%95%8A%EC%9D%80-4%EB%B6%84%EA%B8%B0/ar-AA2jygT1"
+    },
+    {
+     "date": "12.14",
+     "source": "뉴데일리 경제",
+     "tag": "n",
+     "title": "한미 금리 올렸는데 은행주 9% 급락 … 예대마진의 공식이 깨졌다",
+     "summary": "",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450333.html"
+    },
+    {
+     "date": "12.14",
+     "source": "연합뉴스",
+     "tag": "n",
+     "title": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합)",
+     "summary": "",
+     "url": "https://www.yna.co.kr/view/AKR20261214082551008"
+    },
+    {
+     "date": "12.14",
+     "source": "매일경제",
+     "tag": "z",
+     "title": "금리 오르면 웃던 은행주, 이번엔 울었다",
+     "summary": "",
+     "url": "https://www.mk.co.kr/news/business/12233646"
     },
     {
      "date": "12.14",
      "source": "핀포인트뉴스",
-     "tag": "p",
-     "title": "저평가 기업 명단 공개 효과…금융지주·지주사 주가 재평가 기대",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzSlN2THViNFBjTFB2MEk4M2dXdTNHdjFnMlVuNzlfdlZvLVpWVndRMmRxTW52THZteEUzVFUyUlhkUGp1MHVzRVVzOEVfSEtmVzhBQ1gwMlJiVmFlYkY4UXBSLU04UF81MG5ORkpjb3ozTXZJSnpn0gF3QVVfeXFMUHNKU3ZMdWI0UGNMUHYwSTgzZ1d1M0d2MWcyVW43OV92Vm8tWlZWd1EyZHFNbnZMdm14RTNUVTJSWGRQanUwdXNFVXM4RV9IS2ZXOEFDWDAyUmJWYWViRjhRcFItTThQXzUwbk5GSmNvejNNdklKemc?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "경북매일",
      "tag": "z",
-     "title": "금리 올렸는데 은행주가 무너졌다… ‘침체 경고등’ 켜지나",
+     "title": "연준의 매파 변신에 은행주 흔들…KB금융·우리금융 저평가 매력은?",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aSEpiTXlNek16U0EzQUhxNTlwbFhiNGpMa2RKSDY0SEk3N3ltNHIzWW8wU3ZVd0IxWllaUlprMHNTVS16eS1rdFJIN3A2MFNYb2w2cXhRMml3dw?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "매일일보",
-     "tag": "z",
-     "title": "[2026 금융결산] '순익 20조' 눈앞에 둔 4대 지주…'AI 해킹·ELS·금리' 명암 교차",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpTWVRa3pYNk9HWFk4SkpPX1RJWm1Pak5QYi1hdWlpQWpCLVE2VGdHWGJaYmkzWUlaWmt3SDdrV2ZRUnptZ25VT3ZZM2h3VHdSalRzRDNudG9yYjZSMHQzUEJsb20?oc=5"
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513801"
     },
     {
      "date": "12.12",
@@ -1010,31 +914,7 @@
      "tag": "p",
      "title": "AI 공포에 무너진 美 은행주···국내선 '실적·배당' 재평가 기대",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ORW9iVXNQUmJHN1JwN2xrNjRXU015TVhFcl9mOGdmN1BQdWNhcW5tWWhyRl8tZXdyY1RqSGhRNV9IUkdkNU95OEs1eE9SLTZjd29RWFlSSmx5TGJ3NGozN0ltUExjLTA2Vnc?oc=5"
-    },
-    {
-     "date": "12.11",
-     "source": "핀포인트뉴스",
-     "tag": "z",
-     "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔고 삼성SDI·한화에어로스페이스 샀다",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPVnEtOEJFNlJZNmh5THdUeUJlUEpnamlKa19QSXpCblJMTElheUhVTDlDNHVwZTF0RGpFTC05dUl0SmZaM0lvM2FWV05GSjY3eVZpaUNQQ0ZPcXltd2pCc19pejJ6dUQwX0RHNzRGWjZHZXPSAXdBVV95cUxNOEhOS2lpaU53X3dBWDQxbW9Fd0xKV0M5c05QX2RTa09vMHlKbklQU0twR2t4Q1NXYW4xVG05STlraHdlX1JvaDBIVE5lZlVqMnBOX0NCVXdpLUhqZnlDNjRnTGxHWVJkSkJFZzFkQjVYbFF4V0lLQQ?oc=5"
-    },
-    {
-     "date": "12.11",
-     "source": "비즈니스포스트",
-     "tag": "n",
-     "title": "[오늘의 주목주] '금리 인상 우려' 하나금융지주 9%대 하락, 코스피 외인·기관 매도에 5060선 하락 마감",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sbHhIRi04Y19BYmZUQUhoamNqX09kUi1HWHdiN0pRaHlBa09pdF8yZkYxcVVwN1czM293ZUl1TnBuSHVHWkE4STNyb3B4TGFHV0c1Nk9lcHVtSlFMcTE5RzJmc1JvdFNvVktPQ2xlY1k5cE0?oc=5"
-    },
-    {
-     "date": "12.11",
-     "source": "매일일보",
-     "tag": "n",
-     "title": "AI 자금난에 외국인 2.7조 매도...코스피 5% 급락 [마감시황]",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wdWZ3TjZnOWhfMDRLTjdDVjVOaXVQSTdXcllSNlRJcVVCdDdXTTVLcHlRb0VlcXY0RFhaYlJfa0ctc1VoeWRBR21kdGxYZklVcEVjaVVZaXR1RDZDRUtDR3dEYkU?oc=5"
+     "url": "https://www.newsway.co.kr/news/view?ud=2026121116364435645"
     }
    ],
    "stocks": [
@@ -1075,67 +955,35 @@
    "name": "엔터",
    "keywords": "K팝 · 컴백 · 한한령",
    "summary": [
-    "‘불후의 명곡’ 나태주·성리, 16표 차 뒤집기 통했다…시청률 2주 연속 6%대 (위키트리)",
-    "아이언맨 억울할 뻔…로다주, ‘동양인 패싱’ 논란→측근이 밝힌 ‘진짜 이유’ [할리웃통신] (TV리포트)",
-    "네바다 주의회, 우주·국방 입법에 산업계 자문단 꾸려 (K-EnterTech Hub)"
+    "LS증권 \"BTS 빈자리 채울 저연차 IP 주목…엔터 최선호주 하이브\" (이투데이 on MSN)",
+    "17만 6,000원까지 밀린 하이브, 피크아웃 우려는 기우였나… 에스엠·JYP·YG와 4사 주가 비교하니 (newsbuzz)",
+    "4만 6,700원까지 밀린 JYP 주가, 신인 보이그룹 오브더블루가 구원투수 될까… 에스엠·하이브와 4사 성적표 비교 (newsbuzz)"
    ],
    "watch": "체크: 대형 아티스트 컴백·투어, 중국 공연 재개 소식",
    "news": [
     {
-     "date": "12.13",
-     "source": "위키트리",
+     "date": "12.15",
+     "source": "이투데이 on MSN",
      "tag": "z",
-     "title": "‘불후의 명곡’ 나태주·성리, 16표 차 뒤집기 통했다…시청률 2주 연속 6%대",
+     "title": "LS증권 \"BTS 빈자리 채울 저연차 IP 주목…엔터 최선호주 하이브\"",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwQmtGNlJnYm5zcjlyX2NYY1RLb3J5aTUyeFk3TDZxRGE4bi03LUdEblZKWUR1cUZFeTRCUVBzbm9hQ3dzVGtpZjBfeU5vUEU5Mm1WNXpn?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "TV리포트",
-     "tag": "z",
-     "title": "아이언맨 억울할 뻔…로다주, ‘동양인 패싱’ 논란→측근이 밝힌 ‘진짜 이유’ [할리웃통신]",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TQ2QyS19hSlJrRGNfR0M5Yk5CdHJmWC0zZkJuODBhSlM2cS1RODA1VkFfZG0yTk5JNjZJbkIyY0ZnRnFxREhCMVN5Z1pMMVJkQm9ZWGdodHZVZlpSeFZscWdkc9IBaEFVX3lxTFBZRDg4bUtmRkZKbkFwVTlVYmE3T0dBQmpjM2REZGdtNFdYOWVaNEE4ZnhLdHNOQlduSzRSN0doWEJ2SDliX3pPb01PSHpxLUJGU3g3Ujl4UEU0NjhobHFkalE4NFl4YkdL?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "K-EnterTech Hub",
-     "tag": "z",
-     "title": "네바다 주의회, 우주·국방 입법에 산업계 자문단 꾸려",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jbFlqM0M4b0lxd1JnWlpsU0xBWFVGdnVoV0pqLXVFU0pBanlFN2dabTJRaFdxOXA1QnhvSF8wZWJ0UU5Kd2hfdk1HM3BYN0RrdWpvV3pwMDhZTDUxMlZIQw?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "JTBC",
-     "tag": "p",
-     "title": "조재윤, 올빛엔터 전속계약…\"前 소속사 매니저와 인연\"",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Sai1DVTIyaUFyN2xpd1ROZ3pNMVlxWENPSVJBQjlocmxfS3FYOVpRd29Wa1dmQ3NrZ1gxUG5YUHhXWS1VWlF5bnpncGdkdHZOcV9yQQ?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "뉴스버즈",
-     "tag": "z",
-     "title": "4만 6,700원까지 밀린 JYP 주가, 신인 보이그룹 오브더블루가 구원투수 될까… 에스엠·하이브와 4사 성적표 비교",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAweTdzY1RlcnpfRFpvX05wVWktU09lQzc2b0xnVDJETEtpTThidkgwWkRCa1VjdTN2dzg3Rk1FdkxhaG5EYkQtTFJuenh6OFNxX0F2RW9mODhrT0VtVVhBQ3Y0Zkh5eFNCX3pneA?oc=5"
+     "url": "https://www.msn.com/ko-kr/news/other/ls%EC%A6%9D%EA%B6%8C-bts-%EB%B9%88%EC%9E%90%EB%A6%AC-%EC%B1%84%EC%9A%B8-%EC%A0%80%EC%97%B0%EC%B0%A8-ip-%EC%A3%BC%EB%AA%A9-%EC%97%94%ED%84%B0-%EC%B5%9C%EC%84%A0%ED%98%B8%EC%A3%BC-%ED%95%98%EC%9D%B4%EB%B8%8C/ar-AA2jxPM9"
     },
     {
      "date": "12.12",
-     "source": "뉴스버즈",
+     "source": "newsbuzz",
      "tag": "n",
      "title": "17만 6,000원까지 밀린 하이브, 피크아웃 우려는 기우였나… 에스엠·JYP·YG와 4사 주가 비교하니",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUMktHRUUwVkhIcTVxcXY3akVkQmV0alJvTFdZbUZ2MjNrYjZpNGd2TU5YV2l3VW1SNDBUN0hleHE1Z3dmWllhZWhuczhLUU9MVVRzRF9KZDdQc2hqV1k5N3VjTGNLVl9yZVE1cw?oc=5"
+     "url": "https://www.newsbuzz.co.kr/news/articleView.html?idxno=27802"
     },
     {
      "date": "12.12",
-     "source": "뉴스버즈",
+     "source": "newsbuzz",
      "tag": "z",
-     "title": "에스엠, 8만 8,700원 바닥 다지기 끝냈나… 하이브·JYP·YG와 엇갈린 엔터 4사 주가 성적표와 다음 주 분수령",
+     "title": "4만 6,700원까지 밀린 JYP 주가, 신인 보이그룹 오브더블루가 구원투수 될까… 에스엠·하이브와 4사 성적표 비교",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTjN6VHV0bC1vckJMRVhDQngyVHV2R0ZZUVFUVVA4SUE4ZC1iRGQ2ZDhBTkF5cDh2Y25iTVpmVUNQNTJoYVZhc1NTVWZtaElkMHRKQ05LX3RYR0J2YlFwbkNLdEdzaUNoUUVfYw?oc=5"
+     "url": "https://www.newsbuzz.co.kr/news/articleView.html?idxno=27801"
     },
     {
      "date": "12.11",
@@ -1143,7 +991,7 @@
      "tag": "p",
      "title": "[2027년 업종별 전망] ⑤ \"엔터주, 대형 신인 발굴없이 주가 반등 쉽지 않다\"",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UcGxObVhfWmtEcXJLejZOaXFURmhubmROcm4wb2F2dDF2dHpHVXNnVjdRYzhSdmFOY0xCMDZXMjA3d0xFSjVoRHFUcW16d29jODNQeEd4bjd0MXY3SFY3TE9PcEYzUmhPOG95Nko2aDAwZw?oc=5"
+     "url": "https://www.opinionnews.co.kr/news/articleView.html?idxno=148221"
     }
    ],
    "stocks": [
@@ -1179,75 +1027,35 @@
    "name": "자동차",
    "keywords": "관세 · 전기차 · 하이브리드",
    "summary": [
-    "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 (조세금융신문)",
-    "립모터 회장, 중국차 세계시장 점유율 60% 전망…독일·일본식 해외 현지화 강조 (글로벌이코노믹)",
-    "[국제 경제 흐름 읽기] 中, 美 '중국차 2042년까지 차단' 법안 반발…GM 등 불러 경고 (포커스온경제)"
+    "기아, 꺽인 이익률…송호성 ‘유임의 무게’ (FNTIMES on MSN)",
+    "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파 (연합뉴스)",
+    "中 공세 속 인도서 돌파구… 현대차·기아, 첫 90만대 판매 (디지털타임스 on MSN)"
    ],
    "watch": "체크: 미국 관세·판매 실적, 환율",
    "news": [
     {
      "date": "12.14",
-     "source": "조세금융신문",
-     "tag": "p",
-     "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yTFpNZ01ZOE5TTjViWFlHY2FVa0wzdlpIbkdIRmlQQmVOYzBYU3Utb2x4N2o3QlJtS3Y0ME10NTBpazZ5WEFTckJ2cEUxSnplU0Nxc3dPYjc4SUtiZXlPdFhwRQ?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "글로벌이코노믹",
-     "tag": "z",
-     "title": "립모터 회장, 중국차 세계시장 점유율 60% 전망…독일·일본식 해외 현지화 강조",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3B4WHAxLVVBNmZKTnlST3ktdFdVOVE2cndvc05SUDBMYzdDX3Q5OGZMWGNnRzByYi1seUQ0bXUwN01td2E2Z3JhT2ZPWG8yR0w3Z0tBU29tX2pES1VrQmQ1cmZJTlE1eFNBN3BDR1JaUXRoZ29fX09zaWR1dHVpYWZB?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "포커스온경제",
-     "tag": "z",
-     "title": "[국제 경제 흐름 읽기] 中, 美 '중국차 2042년까지 차단' 법안 반발…GM 등 불러 경고",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nTWtEUHJfSVNBQ21kc2tyWE9LeHZ3dk53UGFqQlZYVjktVkt0dFlGUkw0cUdBTXNrMGFuUlg1bWtOWFV5WGFDUXV2VnozSUtGdTVBTDBDQS1jNGMxMnhj?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "강원일보",
-     "tag": "z",
-     "title": "‘속초~고성’ 고속도로 반드시 뚫는다⋯3차 건설계획 발표",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hcEhHWXVzb0JWM0tEajFxeXUwX1lfUUgwZTM4bXl0RDBVU0lwNlFiU2lnaG14WkdUTDI4XzRHSDJzNVMzZTBNd0NHaU1DZzdMd2tZYmZGZnQ1bjg?oc=5"
-    },
-    {
-     "date": "12.14",
-     "source": "한국금융신문",
+     "source": "FNTIMES on MSN",
      "tag": "z",
      "title": "기아, 꺽인 이익률…송호성 ‘유임의 무게’",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUZDZlQXVrUm5yQXUtRXpYVHltc2o1MEIwbjRFWmNtQXJvcDdCVV90QXBScDJQRWpCdUdUeW80Q2p2cW9ZdWh1WU1CaU8xdnV6M2ZZa1F3N0tVX1FzTWY0amppd0xKR2tsYzZMemlTdzRPZzkxcWYydEQ2bw?oc=5"
+     "url": "https://www.msn.com/ko-kr/news/other/%EA%B8%B0%EC%95%84-%EA%BA%BD%EC%9D%B8-%EC%9D%B4%EC%9D%B5%EB%A5%A0-%EC%86%A1%ED%98%B8%EC%84%B1-%EC%9C%A0%EC%9E%84%EC%9D%98-%EB%AC%B4%EA%B2%8C/ar-AA2jscHT"
     },
     {
      "date": "12.13",
-     "source": "AI넷",
-     "tag": "z",
-     "title": "[리비안의 모험심이 로봇택시 시대를 견뎌낼 수 있을까?] 이번 주 공개한 자율주행차 D2는 2028년 우버의 라이드 호출 앱에 합류할 예정이다. D2는 리비안에게 신흥 로보택시 시장에서 발판을 마련해",
+     "source": "연합뉴스",
+     "tag": "p",
+     "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBsNUNaTTl1V0ppRlZwQjRKVHB0YWJ2YjFEWmJKZmlpNGgzYm15d05UZjdsMDFHZ3RZOHgzRnIwREw?oc=5"
+     "url": "https://www.yna.co.kr/view/AKR20261211175400003"
     },
     {
      "date": "12.13",
-     "source": "위키트리",
-     "tag": "z",
-     "title": "‘불후의 명곡’ 나태주·성리, 16표 차 뒤집기 통했다…시청률 2주 연속 6%대",
+     "source": "디지털타임스 on MSN",
+     "tag": "p",
+     "title": "中 공세 속 인도서 돌파구… 현대차·기아, 첫 90만대 판매",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwQmtGNlJnYm5zcjlyX2NYY1RLb3J5aTUyeFk3TDZxRGE4bi03LUdEblZKWUR1cUZFeTRCUVBzbm9hQ3dzVGtpZjBfeU5vUEU5Mm1WNXpn?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "https://www.theleader.co.kr/",
-     "tag": "z",
-     "title": "전남광주 광산구, 자동차관리사업 모범사업자 5곳 지정",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qenJocjFDYk02NjFSUTdKVW04akVoZURUOE1PMDk0NWFyWmloYXJxa19aYWFYajM3WHR0anhaUkcxVUVWLXZhVDMzV0duOV9faG9iM0JxNzA1eTdqenFkNHZ0UHJ2MFdUc1I2Y2hn?oc=5"
+     "url": "https://www.msn.com/ko-kr/news/other/%E4%B8%AD-%EA%B3%B5%EC%84%B8-%EC%86%8D-%EC%9D%B8%EB%8F%84%EC%84%9C-%EB%8F%8C%ED%8C%8C%EA%B5%AC-%ED%98%84%EB%8C%80%EC%B0%A8-%EA%B8%B0%EC%95%84-%EC%B2%AB-90%EB%A7%8C%EB%8C%80-%ED%8C%90%EB%A7%A4/ar-AA2jqrRx"
     }
    ],
    "stocks": [
@@ -1283,75 +1091,67 @@
    "name": "게임",
    "keywords": "신작 · 흥행 · 판호",
    "summary": [
-    "[2027 전망] ④ ‘올드 게임’ 부활·콘솔 대약진…K게임, 中 필두로 글로벌 확장 승부수 (CEO스코어데일리)",
-    "[주간]역주행! 게임주, 찔끔 상승…카겜·펄어비스 강세 (게임앤드)",
-    "킹덤 하츠 IV, 유령 저택·주토피아 첫 공개…빈센트 발렌타인 합류에 2027년 말 출시 (위키트리)"
+    "[클릭 e종목]증시하락에 목표가 내렸지만…신작 뜨면 주가 오를 게임주 (아시아경제 on MSN)",
+    "게임주 상승…시프트업↑·네오리진↓ (NSP통신)",
+    "2025 '3N2K' 실적 전망…넥슨·크래프톤 '웃고' 카카오게임즈 '빨간불' (아이뉴스24)"
    ],
    "watch": "체크: 신작 출시·흥행 지표, 중국 판호 발급",
    "news": [
     {
      "date": "12.14",
-     "source": "CEO스코어데일리",
-     "tag": "z",
-     "title": "[2027 전망] ④ ‘올드 게임’ 부활·콘솔 대약진…K게임, 中 필두로 글로벌 확장 승부수",
+     "source": "아시아경제 on MSN",
+     "tag": "n",
+     "title": "[클릭 e종목]증시하락에 목표가 내렸지만…신작 뜨면 주가 오를 게임주",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03VEFqT3pXaFFPcUdMSUNJUU5WeFlNSklCdHhIUnFSZlBVYV9US0NYOUxwcXJoWUV6X0RyYUhjZ1Fwb2JlZlRBZ05zbzhraldfTzl6UkVXUjI0T1N1ZkZzSjUxbUljcTNU?oc=5"
+     "url": "https://www.msn.com/ko-kr/money/%EC%83%81%EC%9C%84-%EC%A3%BC%EC%8B%9D/%ED%81%B4%EB%A6%AD-e%EC%A2%85%EB%AA%A9-%EC%A6%9D%EC%8B%9C%ED%95%98%EB%9D%BD%EC%97%90-%EB%AA%A9%ED%91%9C%EA%B0%80-%EB%82%B4%EB%A0%B8%EC%A7%80%EB%A7%8C-%EC%8B%A0%EC%9E%91-%EB%9C%A8%EB%A9%B4-%EC%A3%BC%EA%B0%80-%EC%98%A4%EB%A5%BC-%EA%B2%8C%EC%9E%84%EC%A3%BC/ar-AA2jxN23"
     },
     {
-     "date": "12.13",
-     "source": "게임앤드",
+     "date": "12.14",
+     "source": "NSP통신",
      "tag": "p",
-     "title": "[주간]역주행! 게임주, 찔끔 상승…카겜·펄어비스 강세",
+     "title": "게임주 상승…시프트업↑·네오리진↓",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85TUFVQ2dsZE9OMXBrS294ZUtNOHdYWnI5a2QxQ1pCQ0QwV1VOdWhHaDdFT2o0UTYzdlZyUTRrT0VXMVdLOXhTalpNZFBNVjVCSUtoXzFvNFhGa3h2V0xuUjV1OEhpVHJ2YUE?oc=5"
+     "url": "https://www.nspna.com/news/?mode=view&newsid=840503"
     },
     {
-     "date": "12.13",
-     "source": "위키트리",
+     "date": "12.11",
+     "source": "아이뉴스24",
      "tag": "z",
-     "title": "킹덤 하츠 IV, 유령 저택·주토피아 첫 공개…빈센트 발렌타인 합류에 2027년 말 출시",
+     "title": "2025 '3N2K' 실적 전망…넥슨·크래프톤 '웃고' 카카오게임즈 '빨간불'",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KUU93VnU1YjEyQjVHZ3hYX3BPTTcwUHBmMzZyUDBlek51dDgxWkYyU05mZjJzdDEzcW1XakVVX2phNXRGMG9WWVJMMlo4SjVoYk94VmlB?oc=5"
+     "url": "https://www.inews24.com/view/zp/1923765"
     },
     {
-     "date": "12.13",
-     "source": "게임와이",
+     "date": "12.11",
+     "source": "경향게임스",
      "tag": "z",
-     "title": "첫 뽑기는 신데렐라, 3주 뒤 붉은 장미...'실버 팰리스' 일정표",
+     "title": "[게임스토커] ‘반등 성공’ 썸에이지↑, ‘시장 약세’ 컴투스홀딩스↓",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzcEIwUmFTVUZ6T0s2dmRUQ2x5VUtuLVBwWDBGQWx3OXplM1pnSVZQaTlySXhWMWotZ0hzLUI1dTRHOHFvSE5QRV9mVFc2alJQTXJiMy15Sk9NaDM3Zlo5Rk5VaWU3akHSAWtBVV95cUxNcVVCRzFub3JMcHVMbnUtNEthYXFpNF9EbVpMdVYyOVJKQm9PaDRFTlZBT3JjQWlqUVFjU2lXTGlDZjUtdWIxY1lRR0dpa3BOTVFEaFBZQWdpNlk4WGNUeEQ0bGNrU0FYanp3cw?oc=5"
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311332"
     },
     {
-     "date": "12.13",
-     "source": "더게임스",
+     "date": "12.11",
+     "source": "경향게임스",
+     "tag": "p",
+     "title": "[주간 게임주 동향] 정책·신작 훈풍에 녹아내린 겨울, 새해는 ‘신작 가시성’",
+     "summary": "",
+     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311311"
+    },
+    {
+     "date": "12.11",
+     "source": "이넷뉴스",
      "tag": "z",
-     "title": "\" '메이플스토리'의 겨울은 '선택과 확장\"",
+     "title": "[브랜드평판] 크래프톤, 게임 상장기업 12월 1위···NC·넷마블 뒤쫓아",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tY2t4Q05NVWhnVG81Q1A3QVZMMjh4NUFORWNvMzBqMzZBUWpzOHhvVERMY1cyLU1ZNVVNdjRzOXp2VkFhSnFqbFY3MlprdnRiekIwRkFNdHhJR3Q5eGFQMkp6Mml6WUQ3ZmZUSQ?oc=5"
+     "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57333"
     },
     {
-     "date": "12.13",
-     "source": "비즈니스포스트",
+     "date": "12.11",
+     "source": "뉴데일리 경제",
      "tag": "z",
-     "title": "손승철 엠게임 '2세 승계' 밑그림에 쏠린 눈, 게임업계 1세대 창업자들 '출구 전략' 제각각",
+     "title": "PC·콘솔로 전선 넓히는 K-게임 … 멀티플랫폼 전략 본격화",
      "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOaTZZc3AwbDJqM3hYSF9qMGxJc21OdWpRRWd6NWlZME9CUjViSjdxZE5mTUtmUVMxamNZcGdyaU1EMGR3VEVHSGNHXzdGUjhoaXZKN2NwSGpIMGR5R09NWnNvLWtuYmVjNUdNR2k5WUpEanc?oc=5"
-    },
-    {
-     "date": "12.13",
-     "source": "코인리더스",
-     "tag": "n",
-     "title": "시총보다 큰 신주 발행 신청…게임스탑 13% 급락",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IenRfalhXR2o4MFVCWnRRUEpvTEFYdTRaRTZTdlRWTW1zajQ0RG5fT0FJODExZWJfQldQU1JpUWxjTkVsYWdjYmdR?oc=5"
-    },
-    {
-     "date": "12.12",
-     "source": "코인리더스",
-     "tag": "n",
-     "title": "[서학개미 레이더] 게임스톱(GME) 13% 하락…시총 웃도는 6억 주 신주 발행 신청",
-     "summary": "",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GNnNPbHlwc01LcUIzT2k5WVA2X21qSkNEYTVIMkFPSU1fakd4ODZtUHgwOXhTa25RNEtPYjBMWThPVHd1Mm8xSmZB?oc=5"
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150125.html"
     }
    ],
    "stocks": [
